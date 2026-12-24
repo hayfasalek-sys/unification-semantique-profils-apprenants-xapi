@@ -1,0 +1,231 @@
+"""
+30_profil_evaluations_seules.py (copie de 12_qr3_prediction.py, mêmes plis et graine)
+Ablation : un profil fait des seules évaluations (+/- inscription), sans aucun clic,
+prédit-il aussi bien que P3 ? Affiche aussi, pour chaque seuil, le nombre de remises
+GGG enregistrées avant le seuil (explication de l'écart de GGG au ch. 7).
+Lancer : python code/30_profil_evaluations_seules.py (données OULAD dans OULAD/).
+
+Trois profils comparés, pour les mêmes inscriptions OULAD :
+  P1 mono-source brut      : clics VLE agrégés, sans couche sémantique
+  P2 mono-source aligné    : clics VLE répartis par concept commun (ontologie)
+  P3 profil unifié         : P2 + évaluations + inscription
+Seuils de coupure : 30, 60, 90 et 120 jours après le début du module.
+"""
+import csv
+import os
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import f1_score, roc_auc_score
+from sklearn.model_selection import StratifiedGroupKFold
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+sys.stdout.reconfigure(encoding="utf-8")   # évite les erreurs d'accents sous Windows
+
+BASE    = Path(os.environ.get("MEMOIRE_BASE", str(Path(__file__).resolve().parent.parent)))
+OULAD   = BASE / "OULAD"
+RULES   = BASE / "alignment_rules.csv"
+OUT_DIR = BASE / "resultats_QR3_evaluations_seules"
+OUT_DIR.mkdir(exist_ok=True)
+
+CUTOFFS     = [30, 60, 90, 120]
+N_FOLDS     = 5
+N_BOOTSTRAP = 500
+SEED        = 42
+KEYS        = ["code_module", "code_presentation", "id_student"]
+
+
+def lire(nom, **kw):
+    return pd.read_csv(OULAD / nom, na_values="?", **kw)
+
+
+# ------------------------------------------------------------------
+# 1. Règles d'alignement OULAD : activity_type -> concept commun
+# ------------------------------------------------------------------
+with open(RULES, encoding="utf-8") as f:
+    type_to_concept = {r["valeur"]: r["concept_commun"]
+                       for r in csv.DictReader(f, delimiter=";")
+                       if r["source"] == "OULAD" and r["champ"] == "activity_type"}
+CONCEPTS = sorted(set(type_to_concept.values()))
+print(f"Concepts OULAD issus de l'ontologie : {CONCEPTS}")
+
+vle_def = lire("vle.csv", usecols=["id_site", "activity_type"])
+site_concept = vle_def.assign(concept=vle_def["activity_type"].map(type_to_concept)) \
+                      .set_index("id_site")["concept"]
+if site_concept.isna().any():
+    raise SystemExit("Un activity_type n'a pas de règle dans alignment_rules.csv.")
+
+# ------------------------------------------------------------------
+# 2. Lecture de studentVle par morceaux (fichier de 443 Mo)
+# ------------------------------------------------------------------
+print("Lecture de studentVle.csv (quelques minutes)...")
+parts = []
+for chunk in lire("studentVle.csv", chunksize=1_000_000,
+                  dtype={"id_student": "int32", "id_site": "int32",
+                         "date": "int16", "sum_click": "int32"}):
+    chunk = chunk[chunk["date"] <= max(CUTOFFS)]
+    chunk["concept"] = chunk["id_site"].map(site_concept)
+    parts.append(chunk)
+clicks = pd.concat(parts, ignore_index=True)
+for col in ["code_module", "code_presentation", "concept"]:
+    clicks[col] = clicks[col].astype("category")
+print(f"Interactions retenues (jour <= {max(CUTOFFS)}) : {len(clicks):,}")
+
+info    = lire("studentInfo.csv")
+regis   = lire("studentRegistration.csv")
+assess  = lire("studentAssessment.csv").merge(lire("assessments.csv"), on="id_assessment")
+defs    = lire("assessments.csv")
+
+base = info[KEYS + ["final_result"]].merge(regis, on=KEYS, how="left")
+base["y"] = base["final_result"].isin(["Fail", "Withdrawn"]).astype(int)
+
+
+# ------------------------------------------------------------------
+# 3. Construction des profils pour un seuil donné
+# ------------------------------------------------------------------
+def build_profiles(c):
+    # Population : inscriptions encore actives au seuil
+    pop = base[~(base["date_unregistration"] <= c)].copy()
+
+    vle = clicks[clicks["date"] <= c]
+
+    # --- P1 : mono-source brut (une plateforme, sans sémantique) ----
+    g = vle.groupby(KEYS, observed=True)
+    p1 = pd.DataFrame({
+        "total_clicks":  g["sum_click"].sum(),
+        "active_days":   g["date"].nunique(),
+        "n_resources":   g["id_site"].nunique(),
+        "recent_clicks": vle[vle["date"] > c - 14].groupby(KEYS, observed=True)["sum_click"].sum(),
+    })
+
+    # --- P2 : mêmes clics, répartis par concept commun --------------
+    p2 = vle.pivot_table(index=KEYS, columns="concept", values="sum_click",
+                         aggfunc="sum", observed=True)
+    p2 = p2.reindex(columns=CONCEPTS).add_prefix("clicks_")
+
+    # --- P3 : + évaluations et inscription (sources ajoutées) -------
+    sub = assess[assess["date_submitted"] <= c]
+    ga  = sub.groupby(KEYS)
+    due = defs[defs["date"] <= c].groupby(["code_module", "code_presentation"]).size() \
+                                 .rename("n_due").reset_index()
+    p3 = pd.DataFrame({
+        "n_submitted": ga.size(),
+        "mean_score":  ga["score"].mean(),
+        "n_late":      sub[sub["date_submitted"] > sub["date"]].groupby(KEYS).size(),
+    })
+
+    df = pop.set_index(KEYS).join(p1).join(p2).join(p3).reset_index()
+    df = df.merge(due, on=["code_module", "code_presentation"], how="left")
+    df["n_due"] = df["n_due"].fillna(0)
+    df["n_submitted"] = df["n_submitted"].fillna(0)
+    df["n_missed"] = (df["n_due"] - df["n_submitted"]).clip(lower=0)
+    df["mean_score"] = df["mean_score"].fillna(0)          # 0 = aucune note disponible
+    df["reg_days_before"] = -df["date_registration"].fillna(df["date_registration"].median())
+
+    f1 = list(p1.columns)
+    f2 = f1 + list(p2.columns)
+    f3 = f2 + ["n_submitted", "mean_score", "n_late", "n_missed", "reg_days_before"]
+    df[f3] = df[f3].fillna(0)
+    # Profils sans aucun clic, pour isoler l'apport des évaluations.
+    f_eval = ["n_submitted", "mean_score", "n_late", "n_missed", "reg_days_before"]
+    f_eval_sans_insc = ["n_submitted", "mean_score", "n_late", "n_missed"]
+    return df, {"P1_mono_brut": f1, "P2_mono_aligne": f2, "P3_unifie": f3,
+                "P_eval_seules": f_eval, "P_eval_sans_inscription": f_eval_sans_insc}
+
+
+# ------------------------------------------------------------------
+# 4. Modèles et validation croisée (groupes = étudiants)
+# ------------------------------------------------------------------
+MODELS = {
+    "RegLog": lambda: make_pipeline(StandardScaler(),
+                                    LogisticRegression(max_iter=2000, class_weight="balanced")),
+    "RandomForest": lambda: RandomForestClassifier(n_estimators=200, min_samples_leaf=5,
+                                                   class_weight="balanced", n_jobs=-1,
+                                                   random_state=SEED),
+}
+
+
+def out_of_fold(df, feats, make_model, folds):
+    proba = np.zeros(len(df))
+    fold_auc = []
+    for tr, te in folds:
+        m = make_model().fit(df.iloc[tr][feats], df.iloc[tr]["y"])
+        proba[te] = m.predict_proba(df.iloc[te][feats])[:, 1]
+        fold_auc.append(roc_auc_score(df.iloc[te]["y"], proba[te]))
+    return proba, fold_auc
+
+
+def bootstrap_delta(y, pa, pb, ids, rng):
+    """IC à 95 % de AUC(pb) - AUC(pa), par rééchantillonnage des ÉTUDIANTS.
+
+    Une même étudiante peut avoir plusieurs inscriptions (plusieurs modules) :
+    on tire les étudiants avec remise et on prend toutes leurs lignes.
+    """
+    uniques = np.unique(ids)
+    lignes = {u: np.where(ids == u)[0] for u in uniques}
+    deltas = []
+    for _ in range(N_BOOTSTRAP):
+        tirage = rng.choice(uniques, size=len(uniques), replace=True)
+        i = np.concatenate([lignes[u] for u in tirage])
+        if y[i].min() == y[i].max():
+            continue
+        deltas.append(roc_auc_score(y[i], pb[i]) - roc_auc_score(y[i], pa[i]))
+    return np.percentile(deltas, [2.5, 97.5])
+
+
+rows, per_module, rng = [], [], np.random.default_rng(SEED)
+
+for c in CUTOFFS:
+    df, profiles = build_profiles(c)
+    y = df["y"].to_numpy()
+    folds = list(StratifiedGroupKFold(N_FOLDS, shuffle=True, random_state=SEED)
+                 .split(df, y, groups=df["id_student"]))
+    sans_ggg = (df["code_module"] != "GGG").to_numpy()
+    n_ggg = int(((assess["code_module"] == "GGG") & (assess["date_submitted"] <= c)).sum())
+    print(f"Remises GGG enregistrées au plus tard au jour {c} : {n_ggg:,}")
+    print(f"\n=== Seuil {c} jours : {len(df):,} inscriptions, "
+          f"{y.mean():.1%} en échec/abandon ===")
+
+    for mname, make_model in MODELS.items():
+        probas = {}
+        for pname, feats in profiles.items():
+            p, fold_auc = out_of_fold(df, feats, make_model, folds)
+            probas[pname] = p
+            rows.append({
+                "seuil": c, "modele": mname, "profil": pname, "n_variables": len(feats),
+                "AUC": roc_auc_score(y, p),
+                "AUC_ecart_type_plis": np.std(fold_auc),
+                "F1": f1_score(y, p >= 0.5),
+                "AUC_sans_GGG": roc_auc_score(y[sans_ggg], p[sans_ggg]),
+            })
+            for mod, idx in df.groupby("code_module", observed=True).indices.items():
+                if len(set(y[idx])) == 2:
+                    per_module.append({"seuil": c, "modele": mname, "profil": pname,
+                                       "module": mod, "AUC": roc_auc_score(y[idx], p[idx])})
+
+        for a, b in [("P1_mono_brut", "P2_mono_aligne"), ("P1_mono_brut", "P3_unifie"),
+                     ("P_eval_seules", "P3_unifie"), ("P1_mono_brut", "P_eval_seules")]:
+            lo, hi = bootstrap_delta(y, probas[a], probas[b], df["id_student"].to_numpy(), rng)
+            d = roc_auc_score(y, probas[b]) - roc_auc_score(y, probas[a])
+            rows.append({"seuil": c, "modele": mname, "profil": f"Gain {b} vs {a}",
+                         "AUC": d, "IC95_bas": lo, "IC95_haut": hi})
+
+        for r in rows:
+            if r["seuil"] == c and r["modele"] == mname:
+                if "Gain" in r["profil"]:
+                    print(f"  {mname:12s} {r['profil']:36s} dAUC = {r['AUC']:+.3f} "
+                          f"[{r['IC95_bas']:+.3f} ; {r['IC95_haut']:+.3f}]")
+                else:
+                    print(f"  {mname:12s} {r['profil']:36s} AUC = {r['AUC']:.3f} "
+                          f"(+/- {r['AUC_ecart_type_plis']:.3f})  F1 = {r['F1']:.3f}  "
+                          f"AUC sans GGG = {r['AUC_sans_GGG']:.3f}")
+
+pd.DataFrame(rows).to_csv(OUT_DIR / "resultats_QR3_evaluations_seules.csv", index=False, sep=";", decimal=",")
+pd.DataFrame(per_module).to_csv(OUT_DIR / "resultats_QR3_evaluations_seules_par_module.csv",
+                                index=False, sep=";", decimal=",")
+print(f"\nRésultats écrits dans : {OUT_DIR}")

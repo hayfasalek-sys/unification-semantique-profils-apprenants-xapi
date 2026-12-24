@@ -1,0 +1,25 @@
+date;plateforme;debut;fin;activites;remarque
+08/10/2026;Moodle-Reel;17:15;17:20;page section 1;test d'installation
+08/10/2026;Chamilo-Reel;23:00;23:10;étape 1 du parcours;test d'installation
+12/10/2026;Moodle-Reel;19:41;19:48;page S1, URL, fichier, Test 1, forum;pilote
+12/10/2026;Chamilo-Reel;20:33;20:34;étape 1, Auto-évaluation 1;pilote
+13/10/2026;Moodle-Reel;22:42;22:44;Page « Qu'est-ce que la science des données ? » ;
+13/10/2026;Chamilo-Reel;22:42;22:44;Étapes 1 et 2;
+14/10/2026;Moodle-Reel;8:18;8:20;article de référence;
+15/10/2026;Moodle-Reel;16:44;17:05;test 1 tentative 2;
+15/10/2026;Chamilo-Reel;16:44;17:05;étape3, Auto-évaluation1;
+16/10/2026;Moodle-Reel;17:40;18:15;page 2: nettoyer un jeu de données;
+16/10/2026;Chamilo-Reel;17:40;18:15;etape 4 et etape 5;
+17/10/2026;Moodle-Reel;10:42;11:06;Fiche nettoyage;
+18/10/2026;Moodle-Reel;15:16;15:39;Test 2;
+18/10/2026;Chamilo-Reel;15:16;15:39;étape 6, puis Auto-évaluation 2;
+19/10/2026;Moodle-Reel;9:29;11:55;page « Choisir un graphique »;
+19/10/2026;Chamilo-Reel;9:28;11:55;étape 7;
+20/10/2026;Moodle-Reel;9:27;9:57;Galerie de graphiques, puis un message au forum;
+21/10/2026;Moodle-Reel;9:27;9:54;test3, forum;
+21/10/2026;Chamilo-Reel;9:26;9:54;étape 8 puis Auto-évaluation 3;
+22/10/2026;Moodle-Reel;12:15;15:23;page « Régression et classification »;
+22/10/2026;Chamilo-Reel;12:15;15:23;relecture de deux étapes 1 et2;
+23/10/2026;Moodle-Reel;9:16;10:53;Fiche régression;
+24/10/2026;Moodle-Reel;13:32;15:52;test 4;
+24/10/2026;Chamilo-Reel;13:32;15:52;refaire auto-evaluation 2;

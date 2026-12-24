@@ -1,0 +1,48 @@
+# Chaîne complète : Fuseki, scripts, tableau de bord.
+#   docker compose up -d fuseki tableau_de_bord        démarre Fuseki et l'interface
+#   docker compose run --rm chaine bash tout_lancer.sh  lance la chaîne
+#   docker compose run --rm chaine python 10b_ontologie_v5.py   un seul script
+
+x-chaine: &chaine
+  build: .
+  image: memoire-chaine:latest
+  env_file: .env
+  environment:
+    MEMOIRE_BASE: /data
+    FUSEKI_ADMIN_URL: http://fuseki:3030
+  volumes:
+    - ${MEMOIRE_DIR:?Définissez MEMOIRE_DIR dans le fichier .env}:/data
+
+services:
+  fuseki:
+    image: ${FUSEKI_IMAGE:-stain/jena-fuseki}
+    ports:
+      - "3030:3030"
+    environment:
+      ADMIN_PASSWORD: ${FUSEKI_ADMIN_PASSWORD:?Définissez FUSEKI_ADMIN_PASSWORD dans le fichier .env}
+      JVM_ARGS: "-Xmx2g"
+    volumes:
+      - fuseki_data:/fuseki
+    restart: unless-stopped
+
+  chaine:
+    <<: *chaine
+    depends_on:
+      - fuseki
+    profiles: ["outils"]
+
+  tableau_de_bord:
+    <<: *chaine
+    command: >
+      streamlit run tableau_de_bord/app.py
+      --server.address=0.0.0.0 --server.port=8501 --server.headless=true
+    environment:
+      MEMOIRE_BASE: /data
+      FUSEKI_URL: http://fuseki:3030/${FUSEKI_DATASET:-unified_profiles}/sparql
+    ports:
+      - "8501:8501"
+    depends_on:
+      - fuseki
+
+volumes:
+  fuseki_data:

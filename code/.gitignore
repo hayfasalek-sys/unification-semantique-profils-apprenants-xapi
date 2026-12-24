@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.mypy_cache/
+# Expérience réelle : plugin téléchargé, traces brutes (adresses électroniques)
+*.zip
+*.jsonl
+registre_identites*.csv
+!experience_reelle/modeles/registre_identites.csv

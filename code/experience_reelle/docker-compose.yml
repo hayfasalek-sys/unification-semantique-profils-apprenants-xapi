@@ -1,0 +1,113 @@
+# Expérience réelle : deux plateformes qui émettent elles-mêmes du xAPI vers votre LRS.
+# Toutes les commandes se lancent depuis le dossier code (là où se trouve .env) :
+#
+#   docker compose --env-file .env -f experience_reelle/docker-compose.yml --profile moodle up -d
+#   docker compose --env-file .env -f experience_reelle/docker-compose.yml --profile chamilo up -d --build
+#   docker compose --env-file .env -f experience_reelle/docker-compose.yml --profile moodle --profile chamilo stop
+#
+# Moodle : http://localhost:8080    Chamilo : http://localhost:8082
+# Les données restent dans des volumes Docker : « stop » puis « up -d » reprennent là où vous en étiez.
+# Ne lancez jamais « down -v » pendant l'expérience : -v efface les volumes, donc les deux sites.
+
+name: experience_reelle
+
+services:
+  # ------------------------------------------------------------------ Moodle (LMS de l'université)
+  moodle_db:
+    image: postgres:16-alpine
+    profiles: ["moodle"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: moodle
+      POSTGRES_PASSWORD: ${MOODLE_DB_PASSWORD:-moodle}
+      POSTGRES_DB: moodle
+    volumes:
+      - moodle_db:/var/lib/postgresql/data
+
+  moodle:
+    # Moodle 4.5 LTS (PHP 8.3). Le plugin Logstore xAPI 5.1.0 prend en charge Moodle 4.5 à 5.2.
+    image: ${MOODLE_IMAGE:-erseco/alpine-moodle:v4.5.15}
+    profiles: ["moodle"]
+    restart: unless-stopped
+    ports:
+      # Même numéro dehors et dedans : Moodle compare le port de son adresse (SITE_URL) au port
+      # où il reçoit la requête (8080 dans le conteneur) et redirige sans fin s'ils diffèrent.
+      - "8080:8080"
+    environment:
+      SITE_URL: ${MOODLE_URL:-http://localhost:8080}
+      DB_TYPE: pgsql
+      DB_HOST: moodle_db
+      DB_PORT: 5432
+      DB_NAME: moodle
+      DB_USER: moodle
+      DB_PASS: ${MOODLE_DB_PASSWORD:-moodle}
+      DB_PREFIX: mdl_
+      MOODLE_USERNAME: admin
+      MOODLE_PASSWORD: ${MOODLE_ADMIN_PASSWORD:?Définissez MOODLE_ADMIN_PASSWORD dans .env}
+      MOODLE_EMAIL: ${MOODLE_ADMIN_EMAIL:-admin@example.com}
+      MOODLE_LANGUAGE: fr
+      # Pas d'espace dans ces valeurs ni dans les mots de passe : l'image les passe sans
+      # guillemets à l'installateur de Moodle, qui couperait la valeur au premier espace.
+      MOODLE_SITENAME: "Universite-experience"
+      RUN_CRON_TASKS: "true"      # le cron interne envoie les déclarations xAPI au LRS
+    volumes:
+      - moodle_data:/var/www/moodledata
+      - moodle_html:/var/www/html
+    depends_on:
+      - moodle_db
+
+  # ------------------------------------------------------------------ Chamilo (plateforme de formation)
+  chamilo_db:
+    image: mariadb:10.6
+    profiles: ["chamilo"]
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${CHAMILO_DB_ROOT_PASSWORD:-chamilo-root}
+      MARIADB_DATABASE: chamilo
+      MARIADB_USER: chamilo
+      MARIADB_PASSWORD: ${CHAMILO_DB_PASSWORD:-chamilo}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - chamilo_db:/var/lib/mysql
+
+  chamilo:
+    # Image construite sur place (chamilo/Dockerfile) à partir de l'archive officielle de Chamilo.
+    build:
+      context: ./chamilo
+      args:
+        CHAMILO_VERSION: ${CHAMILO_VERSION:-1.11.38}
+    image: experience_reelle_chamilo:${CHAMILO_VERSION:-1.11.38}
+    profiles: ["chamilo"]
+    restart: unless-stopped
+    ports:
+      - "8082:80"
+    volumes:
+      - chamilo_html:/var/www/html
+    depends_on:
+      - chamilo_db
+
+  chamilo_cron:
+    # Chamilo garde les déclarations xAPI dans sa base ; ce service les envoie au LRS
+    # toutes les deux minutes (100 au plus à chaque passage). Avant l'installation de
+    # Chamilo, il affiche des erreurs : c'est normal.
+    build:
+      context: ./chamilo
+      args:
+        CHAMILO_VERSION: ${CHAMILO_VERSION:-1.11.38}
+    image: experience_reelle_chamilo:${CHAMILO_VERSION:-1.11.38}
+    profiles: ["chamilo"]
+    restart: unless-stopped
+    user: www-data
+    working_dir: /var/www/html
+    entrypoint: ["sh", "-c", "while true; do php plugin/xapi/cron/send_statements.php; sleep 120; done"]
+    volumes:
+      - chamilo_html:/var/www/html
+    depends_on:
+      - chamilo
+
+volumes:
+  moodle_db:
+  moodle_data:
+  moodle_html:
+  chamilo_db:
+  chamilo_html:

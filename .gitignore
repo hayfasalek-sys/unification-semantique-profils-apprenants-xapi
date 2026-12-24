@@ -1,0 +1,40 @@
+# Secrets : ne jamais publier
+.env
+**/.env
+!**/.env.example
+
+# Données brutes (à télécharger, voir README)
+OULAD/
+JOWILDER/
+JoWilder/
+
+# Données personnelles de l'expérience réelle
+experience_reelle/registre_identites.csv
+resultats_experience_reelle/traces_brutes.jsonl
+*.jsonl
+
+# Clé d'annotation
+cle_annotation*.csv
+
+# Sorties régénérables ou lourdes
+source_mobile_simulee/
+journaux/
+_archive/
+_transfert_*/
+tdb_*/
+echelle_*.nt
+fuseki_*.log
+
+# Python, éditeurs, système
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

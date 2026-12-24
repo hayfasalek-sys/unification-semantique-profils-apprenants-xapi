@@ -1,0 +1,10 @@
+source;champ;valeur;name;concept_commun;type_alignement;justification
+MobileSimulee;verb;launched;application;NavigationEvent;partiel;Ouverture de l'application : point d'entrée dans l'environnement, mais sans déplacement vers un contenu précis
+MobileSimulee;verb;viewed;lesson;ContentInteractionEvent;direct;Consultation d'une fiche de cours : interaction avec un contenu pédagogique
+MobileSimulee;verb;flipped;flashcard;SelfAssessmentInteractionEvent;partiel;Carte mémoire retournée : l'apprenant se teste, mais aucun résultat n'est enregistré
+MobileSimulee;verb;completed;assessment;AssessmentEvent;direct;Quiz terminé avec un score, noté sur 10 et non sur 100 comme dans OULAD, d'où le score normalisé
+MobileSimulee;verb;searched;glossary;ResourceConsultationEvent;direct;Recherche dans le glossaire : consultation d'une ressource de référence, comme glossary dans OULAD
+MobileSimulee;verb;downloaded;file;ResourceConsultationEvent;partiel;Téléchargement d'un document : l'accès à la ressource est établi, sa lecture ne l'est pas
+MobileSimulee;verb;posted;discussion;SocialInteractionEvent;direct;Message dans un groupe de révision : interaction avec d'autres apprenants, comme forumng dans OULAD
+MobileSimulee;verb;opened;notification;InterfaceEvent;partiel;Ouverture d'une notification : geste d'interface déclenché par l'application plutôt que par l'apprenant
+MobileSimulee;verb;reached;streak;ProgressionEvent;partiel;Série de jours consécutifs : jalon d'assiduité, et non de progression dans le contenu

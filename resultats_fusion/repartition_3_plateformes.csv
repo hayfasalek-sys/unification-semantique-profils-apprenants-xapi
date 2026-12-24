@@ -1,0 +1,11 @@
+concept;JoWilder-Game;MobileSimulee;Moodle-OULAD;JoWilder-Game (part);MobileSimulee (part);Moodle-OULAD (part)
+NavigationEvent;2154;4171;1399;0,4232;0,2423;0,2097
+ContentInteractionEvent;2071;3945;1920;0,4069;0,2292;0,2878
+ResourceConsultationEvent;64;1980;868;0,0126;0,115;0,1301
+AssessmentEvent;90;1305;1324;0,0177;0,0758;0,1985
+SelfAssessmentInteractionEvent;0;3803;0;0,0;0,2209;0,0
+SocialInteractionEvent;0;919;813;0,0;0,0534;0,1219
+EnrollmentEvent;0;0;347;0,0;0,0;0,052
+PassiveExplorationEvent;553;0;0;0,1086;0,0;0,0
+InterfaceEvent;144;1004;0;0,0283;0,0583;0,0
+ProgressionEvent;14;86;0;0,0028;0,005;0,0

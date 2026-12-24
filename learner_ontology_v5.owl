@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://memoire-hayfa.org/learner-ontology#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sourceName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_17_OULAD_forumng">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">forumng</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SocialInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Forum de discussion : aucun équivalent dans un jeu solo</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_16_OULAD_questionnaire">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">questionnaire</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SelfAssessmentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Questionnaire : peut être une enquête et non une évaluation</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_05_OULAD_oucontent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oucontent</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Contenu pédagogique structuré de l'Open University</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_10_OULAD_resource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">resource</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fichier ou document de référence</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_38_JoWilder_object_hover_undefined">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">object_hover</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">undefined</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PassiveExplorationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Survol d'un objet : aucun équivalent OULAD</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_42_JoWilder_checkpoint_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">checkpoint</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProgressionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jalon de sauvegarde : aucun équivalent OULAD</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_07_OULAD_htmlactivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">htmlactivity</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activité HTML interactive : contenu, mais nature exacte non documentée</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#justification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_28_JoWilder_cutscene_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cutscene_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Avancée dans une scène narrative</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_06_OULAD_page">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">page</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Page de contenu pédagogique</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_15_OULAD_externalquiz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">externalquiz</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SelfAssessmentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quiz externe : même limite que quiz</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Platform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#finalResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#accountOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#PlatformAccount"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_03_OULAD_sharedsubpage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sharedsubpage</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sous-page partagée : même fonction que subpage</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_34_JoWilder_notebook_click_prev">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notebook_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prev</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Page précédente du carnet</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#success">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_29_JoWilder_object_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">object_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Examen d'un objet ou d'un indice</justification>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na40770488a954377a46fd97f933a7ed6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ne3f3c11e7fe9436c869535f4211a963f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_43_JoWilder_answered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">verb</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">answered</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AssessmentEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Réponse binaire à une question, alors qu'OULAD fournit un score sur 100</justification>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na619a4c8bfe743c9885f5363b8ac3176">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#NavigationEvent"/>
+    <rdf:rest rdf:nodeID="N01100d7997b44825bc4ab445c38a1c50"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#NavigationEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#PlatformAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Platform account</rdfs:label>
+    <rdfs:comment>An identifier of a learner on one platform, as recorded in the xAPI actor (account or address). It designates a person only through accountOf.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_23_OULAD_unregistered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">verb</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">unregistered</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EnrollmentEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Désinscription : exclue du profil prédictif (fuite d'information)</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_30_JoWilder_observation_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">observation_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Observation d'un élément de l'environnement</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ContentInteractionEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#alignmentType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_36_JoWilder_map_hover_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">map_hover</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PassiveExplorationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Survol de la carte : OULAD n'enregistre aucun survol</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_19_OULAD_oucollaborate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oucollaborate</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SocialInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Session collaborative synchrone : aucun équivalent dans Jo Wilder</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_39_JoWilder_map_click_close">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">map_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">close</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InterfaceEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fermeture de la carte : geste d'interface, pas d'apprentissage</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_37_JoWilder_object_hover_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">object_hover</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PassiveExplorationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Survol d'un objet : aucun équivalent OULAD</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#moduleCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#viaAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#PlatformAccount"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#UnidentifiedLearner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdfs:label>Unidentified learner</rdfs:label>
+    <rdfs:comment>A learner known only through one platform (a game session, an account absent from the institutional registry). Deliberately not disjoint from Student: under the open-world assumption, this person may be a student who has not been identified.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sourceVerb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N231daa28444049c399e30733eace8834">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nced3c8f1f84246e1a191dfbf5150d285"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_21_OULAD_completed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">verb</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">completed</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AssessmentEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Évaluation rendue avec score (studentAssessment)</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#inSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasLearner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <owl:propertyChainAxiom rdf:nodeID="N4506346eb9ac40d69b4381c3f122d753"/>
+    <owl:propertyChainAxiom rdf:nodeID="N770b17f061cf452cb13c0a8fbbb1bed8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_25_JoWilder_map_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">map_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choix d'une destination sur la carte</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_35_JoWilder_notebook_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notebook_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interaction avec le carnet</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_31_JoWilder_notification_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notification_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fait avancer le récit, mais pourrait aussi relever du contrôle d'interface</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Competency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sumClicks">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_26_JoWilder_map_click_undefined">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">map_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">undefined</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Valeur undefined : classement par analogie avec map_click/basic</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_01_OULAD_homepage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">homepage</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Page d'accueil du module : point d'entrée et de déplacement dans le cours</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_18_OULAD_ouwiki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ouwiki</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SocialInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wiki collaboratif : aucun équivalent dans Jo Wilder</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sourcePlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c3710641f2e42889189c7f9e197b80d">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#ResourceConsultationEvent"/>
+    <rdf:rest rdf:nodeID="N13fdbd45e80e485a82035a2e6e699cf1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#studentId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_33_JoWilder_notebook_click_next">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notebook_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">next</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Page suivante du carnet</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_27_JoWilder_person_click_basic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">person_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">basic</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dialogue avec un personnage : avancée du récit pédagogique</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#EnrollmentEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_09_OULAD_repeatactivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">repeatactivity</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activité répétée : nature non documentée, classement par défaut</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ProgressionEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_20_OULAD_ouelluminate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ouelluminate</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SocialInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classe virtuelle synchrone : aucun équivalent dans Jo Wilder</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#holdsAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#PlatformAccount"/>
+    <owl:inverseOf rdf:resource="http://memoire-hayfa.org/learner-ontology#accountOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_32_JoWilder_notebook_click_open">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notebook_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">open</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ouverture du carnet : ressource de référence du joueur</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ruleValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasCompetency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Competency"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Learner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Learner</rdfs:label>
+    <rdfs:comment>A person who learns: the unified identity, independent of any platform. Platform accounts and sessions are linked to it; they are not learners themselves.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#PassiveExplorationEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nced3c8f1f84246e1a191dfbf5150d285">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#AssessmentEvent"/>
+    <rdf:rest rdf:nodeID="N3e13ee34e8c74833bf3ad1f5186b13ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>5.0</owl:versionInfo>
+    <rdfs:comment>Version 5.0: identity is modelled on three levels (person, platform account, session). A game session is no longer a learner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <owl:inverseOf rdf:resource="http://memoire-hayfa.org/learner-ontology#hasLearner"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e13ee34e8c74833bf3ad1f5186b13ba">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#ContentInteractionEvent"/>
+    <rdf:rest rdf:nodeID="N056490f346cd4ea09aadce1e57dc78ec"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#InterfaceEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_22_OULAD_registered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">verb</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">registered</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EnrollmentEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inscription au module : aucun équivalent dans Jo Wilder</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_14_OULAD_quiz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quiz</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SelfAssessmentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clics sur une page de quiz : sans résultat enregistré, donc non équivalent à answered</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#SocialInteractionEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_40_JoWilder_notebook_click_close">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">notebook_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">close</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InterfaceEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fermeture du carnet : geste d'interface</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_02_OULAD_subpage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subpage</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sous-page de structure du cours : déplacement entre sections</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#isPartOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Activity"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Platform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_12_OULAD_glossary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glossary</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glossaire : ressource de référence, analogue au carnet de Jo Wilder</justification>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N056490f346cd4ea09aadce1e57dc78ec">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#EnrollmentEvent"/>
+    <rdf:rest rdf:nodeID="N6fd01165cf8442fcbeed593adfe3362b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_41_JoWilder_object_click_close">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">object_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">close</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InterfaceEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specifique</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fermeture d'un objet : geste d'interface</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_08_OULAD_dualpane">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dualpane</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContentInteractionEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affichage en double volet : contenu, nature exacte non documentée</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_24_JoWilder_navigate_click_undefined">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoWilder</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">event_name</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">navigate_click</ruleValue>
+    <ruleName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">undefined</ruleName>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Déplacement dans l'environnement de jeu</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_13_OULAD_dataplus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dataplus</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partiel</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Base de données consultable : référence, usage exact non documenté</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#targetConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N01100d7997b44825bc4ab445c38a1c50">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#PassiveExplorationEvent"/>
+    <rdf:rest rdf:nodeID="Nad85533b13914d68b265af094f786f35"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3f3c11e7fe9436c869535f4211a963f">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdf:rest rdf:nodeID="Nbc719843ebf6416c99c5be856ede3760"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ruleSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb48dcdbdae934f8bb35f2c30c7903e3d">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#sessionOfLearner"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N770b17f061cf452cb13c0a8fbbb1bed8">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#inSession"/>
+    <rdf:rest rdf:nodeID="Nb48dcdbdae934f8bb35f2c30c7903e3d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sessionId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sessionOfLearner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ResourceConsultationEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc719843ebf6416c99c5be856ede3760">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#PlatformAccount"/>
+    <rdf:rest rdf:nodeID="Nad23d5a3539640e7bff8b3f97110e3b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ruleField">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#institutionalId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Platform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e3b14197035425a82f6a2b6d4e24bec">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#SocialInteractionEvent"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_04_OULAD_folder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">folder</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NavigationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dossier : organisation et accès aux contenus</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Rule_11_OULAD_url">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+    <ruleSource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OULAD</ruleSource>
+    <ruleField rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activity_type</ruleField>
+    <ruleValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">url</ruleValue>
+    <targetConcept rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ResourceConsultationEvent</targetConcept>
+    <alignmentType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">direct</alignmentType>
+    <justification rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lien vers une ressource externe</justification>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#hasSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+    <rdfs:range rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+    <owl:inverseOf rdf:resource="http://memoire-hayfa.org/learner-ontology#sessionOfLearner"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#LearningSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Learning session</rdfs:label>
+    <rdfs:comment>A period of activity on one platform. It belongs to a learner but is not a learner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#GameSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+    <rdfs:label>Game session</rdfs:label>
+    <rdfs:comment>Play session in a serious game, the only unit identified by Jo Wilder. It is not a learner: it belongs to the learner who played it (sessionOfLearner), who may be an identified Student or an UnidentifiedLearner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#platformName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#sourceLearnerId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad23d5a3539640e7bff8b3f97110e3b3">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningSession"/>
+    <rdf:rest rdf:nodeID="N4ad5695aefb945c9bf0335446ababb07"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4506346eb9ac40d69b4381c3f122d753">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#viaAccount"/>
+    <rdf:rest rdf:nodeID="N140c3ea239c54eee864a14709167d7a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N140c3ea239c54eee864a14709167d7a5">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#accountOf"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ad5695aefb945c9bf0335446ababb07">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#LearningEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Learning event</rdfs:label>
+    <rdfs:comment>An observable learning-related event associated with a learner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Activity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#Learner"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad85533b13914d68b265af094f786f35">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#ProgressionEvent"/>
+    <rdf:rest rdf:nodeID="N7c3710641f2e42889189c7f9e197b80d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13fdbd45e80e485a82035a2e6e699cf1">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#SelfAssessmentInteractionEvent"/>
+    <rdf:rest rdf:nodeID="N7e3b14197035425a82f6a2b6d4e24bec"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#ruleName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://memoire-hayfa.org/learner-ontology#AlignmentRule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#eventDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#AlignmentRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#SelfAssessmentInteractionEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://memoire-hayfa.org/learner-ontology#AssessmentEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://memoire-hayfa.org/learner-ontology#LearningEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6fd01165cf8442fcbeed593adfe3362b">
+    <rdf:first rdf:resource="http://memoire-hayfa.org/learner-ontology#InterfaceEvent"/>
+    <rdf:rest rdf:nodeID="Na619a4c8bfe743c9885f5363b8ac3176"/>
+  </rdf:Description>
+</rdf:RDF>

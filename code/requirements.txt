@@ -1,0 +1,14 @@
+# Dépendances de toute la chaîne (testées avec Python 3.12 et 3.13)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+rdflib>=7.0
+owlready2>=0.46
+matplotlib>=3.8
+requests>=2.31
+openpyxl>=3.1
+streamlit>=1.39
+altair>=5.2
+sentence-transformers>=3.0
+pyshacl>=0.26

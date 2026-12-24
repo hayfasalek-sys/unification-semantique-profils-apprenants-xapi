@@ -1,0 +1,13 @@
+annotateur;sous_ensemble;n;accords;accord;kappa;ic_bas;ic_haut
+fiche_encadrant;Règles OULAD / Jo Wilder;43;33;0.7674;0.7336;0.577;0.8657
+fiche_encadrant;Règles de la source mobile simulée;9;7;0.7778;0.7429;0.3919;1.0
+fiche_encadrant;Décisions Moodle / Chamilo;29;27;0.931;0.9142;0.788;1.0
+fiche_encadrant;dont rattachées à un concept;18;16;0.8889;0.8714;0.6703;1.0
+fiche_encadrant;Ensemble;81;67;0.8272;0.8054;0.704;0.8887
+fiche_encadrant;Ensemble, hors périmètre exclu;70;56;0.8;0.7732;0.6538;0.8702
+fiche_annotatrice_externe;Règles OULAD / Jo Wilder;43;40;0.9302;0.919;0.8119;1.0
+fiche_annotatrice_externe;Règles de la source mobile simulée;9;8;0.8889;0.8732;0.6087;1.0
+fiche_annotatrice_externe;Décisions Moodle / Chamilo;29;26;0.8966;0.8674;0.7112;1.0
+fiche_annotatrice_externe;dont rattachées à un concept;18;15;0.8333;0.8085;0.5908;1.0
+fiche_annotatrice_externe;Ensemble;81;74;0.9136;0.9027;0.8192;0.9717
+fiche_annotatrice_externe;Ensemble, hors périmètre exclu;70;63;0.9;0.8866;0.802;0.9661

@@ -1,0 +1,14 @@
+plateforme;concept;nb
+MobileSimulee;AssessmentEvent;43
+MobileSimulee;ContentInteractionEvent;111
+MobileSimulee;InterfaceEvent;20
+MobileSimulee;NavigationEvent;72
+MobileSimulee;ProgressionEvent;4
+MobileSimulee;ResourceConsultationEvent;57
+MobileSimulee;SelfAssessmentInteractionEvent;129
+MobileSimulee;SocialInteractionEvent;27
+Moodle-OULAD;AssessmentEvent;5
+Moodle-OULAD;ContentInteractionEvent;5
+Moodle-OULAD;EnrollmentEvent;1
+Moodle-OULAD;NavigationEvent;4
+Moodle-OULAD;ResourceConsultationEvent;1

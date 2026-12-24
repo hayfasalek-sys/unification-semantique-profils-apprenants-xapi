@@ -1,0 +1,30 @@
+plateforme;verbe;type;nb;comptes;verbe_iri;type_iri;verbe_affiche;exemples;regle
+Chamilo-Reel;viewed;resource;24;2;http://id.tincanapi.com/verb/viewed;http://id.tincanapi.com/activitytype/resource;Viewed;Etape 1. Series | auto_evaluation_1 | ÉTAPE 2 - DataFrame;ContentInteractionEvent
+Chamilo-Reel;answered;question;10;2;http://adlnet.gov/expapi/verbs/answered;http://adlnet.gov/expapi/activities/question;Répondu;Que renvoie df.shape ? | Quel paramètre de read_csv indique le séparateur des colonnes ? | Quelle fonction charge un fichier CSV dans un DataFrame ?;AssessmentEvent
+Chamilo-Reel;complete;assessment;2;2;http://activitystrea.ms/schema/1.0/complete;http://adlnet.gov/expapi/activities/assessment;Completed;Auto-évaluation 1;AssessmentEvent
+Moodle-Reel;create;cmi.interaction;20;1;http://activitystrea.ms/create;http://adlnet.gov/expapi/activities/cmi.interaction;Created;T1Q1 | T1Q2 | T1Q3;HORS_PERIMETRE
+Moodle-Reel;viewed;course;14;2;http://id.tincanapi.com/verb/viewed;https://w3id.org/xapi/cmi5/activitytype/course;Viewed;Introduction à la science des données | Introduction à la science des données. | Universite-experience;NavigationEvent
+Moodle-Reel;viewed;assessment;8;2;http://id.tincanapi.com/verb/viewed;http://adlnet.gov/expapi/activities/assessment;Viewed;Test 1 | Test 2 | Test 3;SelfAssessmentInteractionEvent
+Moodle-Reel;login;lms;6;2;https://xapi.edlm/profiles/edlm-lms/concepts/verbs/login;http://id.tincanapi.com/activitytype/lms;Logged In;Universite-experience;NavigationEvent
+Moodle-Reel;answered;cmi.interaction;5;1;http://adlnet.gov/expapi/verbs/answered;http://adlnet.gov/expapi/activities/cmi.interaction;Answered;T1Q1 | T1Q2 | T1Q3;AssessmentEvent
+Moodle-Reel;create;section;5;1;http://activitystrea.ms/create;http://id.tincanapi.com/activitytype/section;Created;Introduction à la science des données. Section 0 | Introduction à la science des données. Section 1 | Introduction à la science des données. Section 2;HORS_PERIMETRE
+Moodle-Reel;toured;sans_type;5;2;https://xapi.edlm/profiles/edlm-lms/concepts/verbs/toured;;Toured;;InterfaceEvent
+Moodle-Reel;viewed;page;5;2;http://id.tincanapi.com/verb/viewed;https://w3id.org/xapi/acrossx/activities/page;Viewed;Nettoyer un jeu de données | Qu'est-ce que la science des données ?;ContentInteractionEvent
+Moodle-Reel;create;assessment;4;1;http://activitystrea.ms/create;http://adlnet.gov/expapi/activities/assessment;Created;Test 1 | Test 2 | Test 3;HORS_PERIMETRE
+Moodle-Reel;create;page;4;1;http://activitystrea.ms/create;https://w3id.org/xapi/acrossx/activities/page;Created;Choisir un graphique | Nettoyer un jeu de données | Qu'est-ce que la science des données ?;HORS_PERIMETRE
+Moodle-Reel;enrolled;course;3;2;https://xapi.edlm/profiles/edlm-lms/concepts/verbs/enrolled;https://w3id.org/xapi/cmi5/activitytype/course;Enrolled;Introduction à la science des données.;EnrollmentEvent
+Moodle-Reel;viewed;forum;3;2;http://id.tincanapi.com/verb/viewed;https://xapi.edlm/profiles/edlm-lms/concepts/activity-types/forum;Viewed;Questions sur le cours;SocialInteractionEvent
+Moodle-Reel;create;link;2;1;http://activitystrea.ms/create;http://adlnet.gov/expapi/activities/link;Created;Article de référence | Galerie de graphiques;HORS_PERIMETRE
+Moodle-Reel;create;resource;2;1;http://activitystrea.ms/create;http://id.tincanapi.com/activitytype/resource;Created;Fiche nettoyage | fiche régression;HORS_PERIMETRE
+Moodle-Reel;completed;attempt;1;1;http://adlnet.gov/expapi/verbs/completed;http://adlnet.gov/expapi/activities/attempt;Completed;Test 1 Attempt 1;AssessmentEvent
+Moodle-Reel;create;course;1;1;http://activitystrea.ms/create;https://w3id.org/xapi/cmi5/activitytype/course;Created;Introduction à la science des données.;HORS_PERIMETRE
+Moodle-Reel;create;discussion;1;1;http://activitystrea.ms/create;http://id.tincanapi.com/activitytype/discussion;Created;clarification chapitre 1;SocialInteractionEvent
+Moodle-Reel;create;forum;1;1;http://activitystrea.ms/create;https://xapi.edlm/profiles/edlm-lms/concepts/activity-types/forum;Created;Questions sur le cours;HORS_PERIMETRE
+Moodle-Reel;edited;course;1;1;https://w3id.org/xapi/acrossx/verbs/edited;https://w3id.org/xapi/cmi5/activitytype/course;Edited;Introduction à la science des données;HORS_PERIMETRE
+Moodle-Reel;imported;file;1;1;http://adlnet.gov/expapi/verbs/imported;http://adlnet.gov/expapi/activities/file;Imported;Questions in gift format;HORS_PERIMETRE
+Moodle-Reel;leave;course;1;1;http://activitystrea.ms/leave;https://w3id.org/xapi/cmi5/activitytype/course;Left;Introduction à la science des données.;EnrollmentEvent
+Moodle-Reel;receive;review;1;1;http://activitystrea.ms/schema/1.0/receive;http://activitystrea.ms/schema/1.0/review;Received;Review;ResourceConsultationEvent
+Moodle-Reel;start;attempt;1;1;http://activitystrea.ms/schema/1.0/start;http://adlnet.gov/expapi/activities/attempt;Started;Test 1 Attempt 1;SelfAssessmentInteractionEvent
+Moodle-Reel;subscribed;discussion;1;1;https://xapi.edlm/profiles/edlm-lms/concepts/verbs/subscribed;http://id.tincanapi.com/activitytype/discussion;Subscribed;clarification chapitre 1;HORS_PERIMETRE
+Moodle-Reel;viewed;link;1;1;http://id.tincanapi.com/verb/viewed;http://adlnet.gov/expapi/activities/link;Viewed;Article de référence;ResourceConsultationEvent
+Moodle-Reel;viewed;resource;1;1;http://id.tincanapi.com/verb/viewed;http://id.tincanapi.com/activitytype/resource;Viewed;Fiche nettoyage;ResourceConsultationEvent

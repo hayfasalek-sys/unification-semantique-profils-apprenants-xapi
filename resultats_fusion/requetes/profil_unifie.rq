@@ -1,0 +1,16 @@
+PREFIX :     <http://memoire-hayfa.org/learner-ontology#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Profil unifié d'un apprenant : une seule requête, quelle que soit la plateforme
+SELECT ?plateforme ?concept (COUNT(DISTINCT ?e) AS ?nb)
+WHERE {
+  ?e :hasLearner <URI_DE_L_APPRENANT> ;
+     :hasPlatform/:platformName ?plateforme ;
+     a ?concept .
+  ?concept rdfs:subClassOf :LearningEvent .
+}
+GROUP BY ?plateforme ?concept
+ORDER BY ?plateforme ?concept

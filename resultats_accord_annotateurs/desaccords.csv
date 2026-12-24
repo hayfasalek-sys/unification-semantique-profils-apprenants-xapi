@@ -1,0 +1,16 @@
+cle;fichier_regles;type_alignement;autrice;fiche_encadrant;fiche_annotatrice_externe;certitude_fiche_encadrant;certitude_fiche_annotatrice_externe
+JoWilder|event_name|notebook_click|basic;alignment_rules.csv;direct;ResourceConsultationEvent;ContentInteractionEvent;ResourceConsultationEvent;2;2
+JoWilder|event_name|notebook_click|next;alignment_rules.csv;direct;ResourceConsultationEvent;NavigationEvent;NavigationEvent;3;1
+JoWilder|event_name|notebook_click|prev;alignment_rules.csv;direct;ResourceConsultationEvent;NavigationEvent;NavigationEvent;3;1
+JoWilder|event_name|notification_click|basic;alignment_rules.csv;partiel;ContentInteractionEvent;InterfaceEvent;InterfaceEvent;2;2
+OULAD|activity_type|dualpane|;alignment_rules.csv;partiel;ContentInteractionEvent;HORS_PERIMETRE;ContentInteractionEvent;1;1
+OULAD|activity_type|folder|;alignment_rules.csv;direct;NavigationEvent;ResourceConsultationEvent;NavigationEvent;2;2
+OULAD|activity_type|htmlactivity|;alignment_rules.csv;partiel;ContentInteractionEvent;HORS_PERIMETRE;ContentInteractionEvent;1;2
+OULAD|activity_type|repeatactivity|;alignment_rules.csv;partiel;ContentInteractionEvent;HORS_PERIMETRE;ContentInteractionEvent;1;1
+OULAD|activity_type|sharedsubpage|;alignment_rules.csv;direct;NavigationEvent;ContentInteractionEvent;NavigationEvent;2;2
+OULAD|activity_type|subpage|;alignment_rules.csv;direct;NavigationEvent;ContentInteractionEvent;NavigationEvent;2;2
+MobileSimulee|verb|flipped|flashcard;alignment_rules_mobile.csv;partiel;SelfAssessmentInteractionEvent;ContentInteractionEvent;SelfAssessmentInteractionEvent;3;3
+MobileSimulee|verb|launched|application;alignment_rules_mobile.csv;partiel;NavigationEvent;InterfaceEvent;HORS_PERIMETRE;3;2
+Moodle-Reel|verb|login|lms;alignment_rules_reel.csv;partiel;NavigationEvent;InterfaceEvent;HORS_PERIMETRE;3;2
+Moodle-Reel|verb|receive|review;alignment_rules_reel.csv;partiel;ResourceConsultationEvent;ContentInteractionEvent;SelfAssessmentInteractionEvent;2;2
+Moodle-Reel|verb|toured|sans_type;alignment_rules_reel.csv;partiel;InterfaceEvent;InterfaceEvent;HORS_PERIMETRE;2;1

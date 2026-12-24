@@ -1,0 +1,8 @@
+question;scenario;intitule;B0_union_xapi;B1_normalisation;M_mediation
+CQ1;S1;Répartition des événements par concept commun, toutes plateformes;partiel (verbe);oui;oui
+CQ2;S1;Comparer la part d'une activité (ex. évaluations) entre plateformes;partiel (verbe);oui;oui
+CQ3;S4;Toutes les traces d'une personne, toutes plateformes;non (un acteur = un apprenant);non;oui
+CQ4;S3;Pour un événement : vocabulaire d'origine, règle appliquée, justification;verbe seul;non;oui
+CQ5;S2;Analyse fine propre à une plateforme (clics par type d'activité natif OULAD);non (OULAD : un seul verbe);non;oui
+CQ6;S3;Lister les correspondances partielles ou spécifiques (où la comparaison est fragile);non;non;oui
+CQ7;S3;Repérer les déclarations qu'aucune règle ne couvre;non (classées d'office);selon le profil;oui

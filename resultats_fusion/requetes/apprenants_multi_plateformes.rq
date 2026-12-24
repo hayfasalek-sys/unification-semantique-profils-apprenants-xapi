@@ -1,0 +1,16 @@
+PREFIX :     <http://memoire-hayfa.org/learner-ontology#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Apprenants (personnes) dont les traces proviennent de plusieurs plateformes
+SELECT ?apprenant (COUNT(DISTINCT ?plateforme) AS ?plateformes) (COUNT(?e) AS ?evenements)
+       (GROUP_CONCAT(DISTINCT ?plateforme; separator=" + ") AS ?liste)
+WHERE {
+  ?e :hasLearner ?apprenant ;
+     :hasPlatform/:platformName ?plateforme .
+}
+GROUP BY ?apprenant
+HAVING (COUNT(DISTINCT ?plateforme) >= 2)
+ORDER BY DESC(?evenements)

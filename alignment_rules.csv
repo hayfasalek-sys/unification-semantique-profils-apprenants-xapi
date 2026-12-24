@@ -1,0 +1,44 @@
+source;champ;valeur;name;concept_commun;type_alignement;justification
+OULAD;activity_type;homepage;;NavigationEvent;direct;Page d'accueil du module : point d'entrée et de déplacement dans le cours
+OULAD;activity_type;subpage;;NavigationEvent;direct;Sous-page de structure du cours : déplacement entre sections
+OULAD;activity_type;sharedsubpage;;NavigationEvent;direct;Sous-page partagée : même fonction que subpage
+OULAD;activity_type;folder;;NavigationEvent;direct;Dossier : organisation et accès aux contenus
+OULAD;activity_type;oucontent;;ContentInteractionEvent;direct;Contenu pédagogique structuré de l'Open University
+OULAD;activity_type;page;;ContentInteractionEvent;direct;Page de contenu pédagogique
+OULAD;activity_type;htmlactivity;;ContentInteractionEvent;partiel;Activité HTML interactive : contenu, mais nature exacte non documentée
+OULAD;activity_type;dualpane;;ContentInteractionEvent;partiel;Affichage en double volet : contenu, nature exacte non documentée
+OULAD;activity_type;repeatactivity;;ContentInteractionEvent;partiel;Activité répétée : nature non documentée, classement par défaut
+OULAD;activity_type;resource;;ResourceConsultationEvent;direct;Fichier ou document de référence
+OULAD;activity_type;url;;ResourceConsultationEvent;direct;Lien vers une ressource externe
+OULAD;activity_type;glossary;;ResourceConsultationEvent;direct;Glossaire : ressource de référence, analogue au carnet de Jo Wilder
+OULAD;activity_type;dataplus;;ResourceConsultationEvent;partiel;Base de données consultable : référence, usage exact non documenté
+OULAD;activity_type;quiz;;SelfAssessmentInteractionEvent;partiel;Clics sur une page de quiz : sans résultat enregistré, donc non équivalent à answered
+OULAD;activity_type;externalquiz;;SelfAssessmentInteractionEvent;partiel;Quiz externe : même limite que quiz
+OULAD;activity_type;questionnaire;;SelfAssessmentInteractionEvent;partiel;Questionnaire : peut être une enquête et non une évaluation
+OULAD;activity_type;forumng;;SocialInteractionEvent;specifique;Forum de discussion : aucun équivalent dans un jeu solo
+OULAD;activity_type;ouwiki;;SocialInteractionEvent;specifique;Wiki collaboratif : aucun équivalent dans Jo Wilder
+OULAD;activity_type;oucollaborate;;SocialInteractionEvent;specifique;Session collaborative synchrone : aucun équivalent dans Jo Wilder
+OULAD;activity_type;ouelluminate;;SocialInteractionEvent;specifique;Classe virtuelle synchrone : aucun équivalent dans Jo Wilder
+OULAD;verb;completed;;AssessmentEvent;direct;Évaluation rendue avec score (studentAssessment)
+OULAD;verb;registered;;EnrollmentEvent;specifique;Inscription au module : aucun équivalent dans Jo Wilder
+OULAD;verb;unregistered;;EnrollmentEvent;specifique;Désinscription : exclue du profil prédictif (fuite d'information)
+JoWilder;event_name;navigate_click;undefined;NavigationEvent;direct;Déplacement dans l'environnement de jeu
+JoWilder;event_name;map_click;basic;NavigationEvent;direct;Choix d'une destination sur la carte
+JoWilder;event_name;map_click;undefined;NavigationEvent;partiel;Valeur undefined : classement par analogie avec map_click/basic
+JoWilder;event_name;person_click;basic;ContentInteractionEvent;direct;Dialogue avec un personnage : avancée du récit pédagogique
+JoWilder;event_name;cutscene_click;basic;ContentInteractionEvent;direct;Avancée dans une scène narrative
+JoWilder;event_name;object_click;basic;ContentInteractionEvent;direct;Examen d'un objet ou d'un indice
+JoWilder;event_name;observation_click;basic;ContentInteractionEvent;direct;Observation d'un élément de l'environnement
+JoWilder;event_name;notification_click;basic;ContentInteractionEvent;partiel;Fait avancer le récit, mais pourrait aussi relever du contrôle d'interface
+JoWilder;event_name;notebook_click;open;ResourceConsultationEvent;direct;Ouverture du carnet : ressource de référence du joueur
+JoWilder;event_name;notebook_click;next;ResourceConsultationEvent;direct;Page suivante du carnet
+JoWilder;event_name;notebook_click;prev;ResourceConsultationEvent;direct;Page précédente du carnet
+JoWilder;event_name;notebook_click;basic;ResourceConsultationEvent;direct;Interaction avec le carnet
+JoWilder;event_name;map_hover;basic;PassiveExplorationEvent;specifique;Survol de la carte : OULAD n'enregistre aucun survol
+JoWilder;event_name;object_hover;basic;PassiveExplorationEvent;specifique;Survol d'un objet : aucun équivalent OULAD
+JoWilder;event_name;object_hover;undefined;PassiveExplorationEvent;specifique;Survol d'un objet : aucun équivalent OULAD
+JoWilder;event_name;map_click;close;InterfaceEvent;specifique;Fermeture de la carte : geste d'interface, pas d'apprentissage
+JoWilder;event_name;notebook_click;close;InterfaceEvent;specifique;Fermeture du carnet : geste d'interface
+JoWilder;event_name;object_click;close;InterfaceEvent;specifique;Fermeture d'un objet : geste d'interface
+JoWilder;event_name;checkpoint;basic;ProgressionEvent;specifique;Jalon de sauvegarde : aucun équivalent OULAD
+JoWilder;verb;answered;;AssessmentEvent;partiel;Réponse binaire à une question, alors qu'OULAD fournit un score sur 100

@@ -1,0 +1,6 @@
+critère;seuil;valeur;verdict
+C1 émission;≥ 95 % de déclarations exploitables par plateforme;"Chamilo-Reel 100,0 % ; Moodle-Reel 100,0 %";satisfait
+C2 alignement;≥ 80 % des déclarations de la participante alignées, aucune classée par défaut;177 sur 205 (86,3 %);satisfait
+C3 identité;comptes du registre reliés, 0 compte à deux personnes, 0 événement sans personne, profil multi-plateforme, HermiT conforme;"2/2 reliés ; 0 ; 0 ; 1/1 multi-plateformes ; HermiT 3/3";satisfait
+C4 fidélité au journal;≥ 90 % des séances notées retrouvées, aucun jour de traces sans séance;"23/24 ; 0 jour(s) sans séance";satisfait
+C5 personnalisation;descriptif (pas de seuil);voir section 6;—

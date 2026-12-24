@@ -1,0 +1,88 @@
+# Item 8 (option B) : invariants du graphe unifié exprimés en SHACL.
+# Noms de propriétés vérifiés sur learner_ontology_v5.owl (30 nov. 2026).
+@prefix :     <http://memoire-hayfa.org/learner-ontology#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix fs:   <http://memoire-hayfa.org/shapes#> .
+
+# I1 : tout événement relève d'exactement un concept commun (double typage).
+fs:EvenementUnConcept a sh:NodeShape ;
+  sh:targetClass :LearningEvent ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "I1 : l'événement doit relever d'exactement un concept commun" ;
+    sh:prefixes fs:prefixes ;
+    sh:select """SELECT $this WHERE {
+        { SELECT $this (COUNT(DISTINCT ?c) AS ?n) WHERE {
+            OPTIONAL { $this a ?c . ?c rdfs:subClassOf :LearningEvent . FILTER(?c != :LearningEvent) } }
+          GROUP BY $this }
+        FILTER(?n != 1) }""" ] .
+
+# I2 : tout événement a exactement une personne, une plateforme et son vocabulaire d'origine (traçabilité).
+fs:EvenementRattache a sh:NodeShape ;
+  sh:targetClass :LearningEvent ;
+  sh:property [ sh:path :hasLearner ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Learner ;
+                sh:message "I2 : un événement doit avoir une et une seule personne (Learner)" ] ;
+  sh:property [ sh:path :hasPlatform ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:message "I2 : un événement doit avoir une et une seule plateforme" ] ;
+  sh:property [ sh:path :sourceVerb ; sh:minCount 1 ; sh:datatype xsd:string ;
+                sh:message "I2 : vocabulaire d'origine (sourceVerb) manquant" ] .
+
+# I3 : un compte désigne au plus une personne, jamais une session ni un autre compte.
+fs:CompteUnePersonne a sh:NodeShape ;
+  sh:targetClass :PlatformAccount ;
+  sh:property [ sh:path :accountOf ; sh:maxCount 1 ; sh:class :Learner ;
+                sh:message "I3 : un compte doit désigner au plus une personne" ] .
+
+# I4 : une session appartient à exactement une personne.
+fs:SessionUnePersonne a sh:NodeShape ;
+  sh:targetClass :LearningSession ;
+  sh:property [ sh:path :sessionOfLearner ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Learner ;
+                sh:message "I4 : une session doit appartenir à une et une seule personne" ] .
+
+# I5 : aucun événement n'est relié par hasLearner à une session ou à un compte.
+fs:PasDeSessionCommePersonne a sh:NodeShape ;
+  sh:targetObjectsOf :hasLearner ;
+  sh:not [ sh:or ( [ sh:class :LearningSession ] [ sh:class :PlatformAccount ] ) ] ;
+  sh:message "I5 : hasLearner pointe vers une session ou un compte" .
+
+# I6 : la personne d'un événement de jeu est celle de sa session (chaîne inSession o sessionOfLearner matérialisée).
+fs:CoherenceSession a sh:NodeShape ;
+  sh:targetSubjectsOf :inSession ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "I6 : la personne de l'événement diffère de celle de sa session" ;
+    sh:prefixes fs:prefixes ;
+    sh:select """SELECT $this WHERE { $this :inSession/:sessionOfLearner ?p .
+                 FILTER NOT EXISTS { $this :hasLearner ?p } }""" ] .
+
+# I7 : idem pour les comptes (viaAccount o accountOf).
+fs:CoherenceCompte a sh:NodeShape ;
+  sh:targetSubjectsOf :viaAccount ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "I7 : la personne de l'événement diffère de celle de son compte" ;
+    sh:prefixes fs:prefixes ;
+    sh:select """SELECT $this WHERE { $this :viaAccount/:accountOf ?p .
+                 FILTER NOT EXISTS { $this :hasLearner ?p } }""" ] .
+
+# I8 : le concept de chaque événement est celui que donne une règle d'alignement pour son vocabulaire d'origine
+#      (traçabilité : aucun événement classé sans règle, ni classé autrement que sa règle).
+fs:EvenementJustifieParUneRegle a sh:NodeShape ;
+  sh:targetClass :LearningEvent ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "I8 : aucune règle d'alignement ne justifie le concept de cet événement" ;
+    sh:prefixes fs:prefixes ;
+    sh:select """SELECT $this WHERE {
+        $this a ?c . ?c rdfs:subClassOf :LearningEvent . FILTER(?c != :LearningEvent)
+        $this :sourceVerb ?v . OPTIONAL { $this :sourceName ?n }
+        BIND(STRAFTER(STR(?c), "#") AS ?cn)
+        FILTER NOT EXISTS {
+          ?r a :AlignmentRule ; :targetConcept ?tc ; :ruleValue ?rv .
+          FILTER(STR(?tc) = ?cn)
+          OPTIONAL { ?r :ruleName ?rn }
+          FILTER( (BOUND(?rn) && STR(?rv) = STR(?v) && BOUND(?n) && STR(?rn) = STR(?n))
+               || (!BOUND(?rn) && (STR(?rv) = STR(?v) || (BOUND(?n) && STR(?rv) = STR(?n)))) ) } }""" ] .
+
+fs:prefixes sh:declare
+  [ sh:prefix "" ; sh:namespace "http://memoire-hayfa.org/learner-ontology#"^^xsd:anyURI ] ,
+  [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] .

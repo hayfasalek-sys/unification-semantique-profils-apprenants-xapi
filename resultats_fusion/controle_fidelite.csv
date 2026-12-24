@@ -1,0 +1,11 @@
+action_native;verbe;type_activite;concept;type_alignement;journal;graphe;ecartes_non_alignes;conforme
+app_opened;launched;application;NavigationEvent;partiel;4171;4171;0;True
+lesson_viewed;viewed;lesson;ContentInteractionEvent;direct;3945;3945;0;True
+flashcard_flipped;flipped;flashcard;SelfAssessmentInteractionEvent;partiel;3803;3803;0;True
+quiz_completed;completed;assessment;AssessmentEvent;direct;1305;1305;0;True
+glossary_searched;searched;glossary;ResourceConsultationEvent;direct;1037;1037;0;True
+pdf_downloaded;downloaded;file;ResourceConsultationEvent;partiel;943;943;0;True
+study_group_message;posted;discussion;SocialInteractionEvent;direct;919;919;0;True
+notification_opened;opened;notification;InterfaceEvent;partiel;1004;1004;0;True
+streak_reached;reached;streak;ProgressionEvent;partiel;86;86;0;True
+reminder_set;scheduled;reminder;(aucune règle);;331;0;331;True

@@ -1,0 +1,54 @@
+source;champ;valeur;name;description
+OULAD;activity_type;homepage;;Page d'accueil du module dans l'environnement d'apprentissage
+OULAD;activity_type;subpage;;Sous-page de la structure du cours
+OULAD;activity_type;sharedsubpage;;Sous-page partagée entre plusieurs modules
+OULAD;activity_type;folder;;Dossier regroupant des éléments du cours
+OULAD;activity_type;oucontent;;Contenu de cours structuré de l'Open University (texte de cours en ligne)
+OULAD;activity_type;page;;Page web simple créée par l'équipe pédagogique
+OULAD;activity_type;htmlactivity;;"Activité au format HTML ; nature exacte non documentée par OULAD"
+OULAD;activity_type;dualpane;;"Page affichée en double volet ; nature exacte non documentée par OULAD"
+OULAD;activity_type;repeatactivity;;"Activité répétée ; nature non documentée par OULAD"
+OULAD;activity_type;resource;;Fichier ou document mis à disposition (PDF, etc.)
+OULAD;activity_type;url;;Lien vers une page web externe
+OULAD;activity_type;glossary;;Glossaire du module
+OULAD;activity_type;dataplus;;"Base de données consultable ; usage non documenté par OULAD"
+OULAD;activity_type;quiz;;"Page d'un quiz ; seuls les clics sont enregistrés, ni les réponses ni le score"
+OULAD;activity_type;externalquiz;;"Quiz hébergé hors de la plateforme ; seuls les clics sont enregistrés"
+OULAD;activity_type;questionnaire;;"Questionnaire ; seuls les clics sont enregistrés"
+OULAD;activity_type;forumng;;Forum de discussion
+OULAD;activity_type;ouwiki;;Wiki collaboratif
+OULAD;activity_type;oucollaborate;;Outil de session collaborative en direct
+OULAD;activity_type;ouelluminate;;Outil de classe virtuelle en direct
+OULAD;verb;completed;;Évaluation rendue par l'étudiant, avec son score sur 100
+OULAD;verb;registered;;Inscription de l'étudiant au module
+OULAD;verb;unregistered;;Désinscription de l'étudiant du module
+JoWilder;event_name;navigate_click;undefined;Clic pour se déplacer dans le décor du jeu
+JoWilder;event_name;map_click;basic;Clic sur une destination de la carte
+JoWilder;event_name;map_click;undefined;"Clic sur la carte ; précision non renseignée"
+JoWilder;event_name;person_click;basic;Clic sur un personnage, qui ouvre un dialogue
+JoWilder;event_name;cutscene_click;basic;Clic pendant une scène cinématique du récit
+JoWilder;event_name;object_click;basic;Clic sur un objet du décor
+JoWilder;event_name;observation_click;basic;Clic sur un élément du décor à observer
+JoWilder;event_name;notification_click;basic;Clic sur une notification affichée par le jeu
+JoWilder;event_name;notebook_click;open;Ouverture du carnet de l'enquêteur
+JoWilder;event_name;notebook_click;next;Passage à la page suivante du carnet
+JoWilder;event_name;notebook_click;prev;Retour à la page précédente du carnet
+JoWilder;event_name;notebook_click;basic;Clic dans le carnet
+JoWilder;event_name;map_hover;basic;Pointeur de la souris sur la carte, sans clic
+JoWilder;event_name;object_hover;basic;Pointeur de la souris sur un objet, sans clic
+JoWilder;event_name;object_hover;undefined;"Pointeur de la souris sur un objet, sans clic ; précision non renseignée"
+JoWilder;event_name;map_click;close;Fermeture de la carte
+JoWilder;event_name;notebook_click;close;Fermeture du carnet
+JoWilder;event_name;object_click;close;Fermeture de la fenêtre d'un objet
+JoWilder;event_name;checkpoint;basic;Point de sauvegarde atteint dans le jeu
+JoWilder;verb;answered;;Réponse de l'élève à une question de compréhension, enregistrée comme juste ou fausse
+MobileSimulee;verb;launched;application;Ouverture de l'application de révision sur le téléphone
+MobileSimulee;verb;viewed;lesson;Affichage d'une fiche de cours dans l'application
+MobileSimulee;verb;flipped;flashcard;Carte mémoire retournée pour voir la réponse au verso
+MobileSimulee;verb;completed;assessment;Quiz de l'application terminé, avec une note sur 10
+MobileSimulee;verb;searched;glossary;Recherche d'un terme dans le glossaire de l'application
+MobileSimulee;verb;downloaded;file;Téléchargement d'un document PDF du cours
+MobileSimulee;verb;posted;discussion;Message publié dans un groupe de révision entre étudiants
+MobileSimulee;verb;opened;notification;Ouverture d'une notification envoyée par l'application
+MobileSimulee;verb;reached;streak;Série de jours d'utilisation consécutifs atteinte
+MobileSimulee;verb;scheduled;reminder;Programmation d'un rappel de révision

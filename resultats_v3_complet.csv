@@ -1,0 +1,44 @@
+plateforme;valeur;concept;type;n
+OULAD;dataplus;ResourceConsultationEvent;partiel;13506
+OULAD;dualpane;ContentInteractionEvent;partiel;10153
+OULAD;externalquiz;SelfAssessmentInteractionEvent;partiel;50910
+OULAD;folder;NavigationEvent;direct;4678
+OULAD;forumng;SocialInteractionEvent;specifique;2408457
+OULAD;glossary;ResourceConsultationEvent;direct;17435
+OULAD;homepage;NavigationEvent;direct;1735226
+OULAD;htmlactivity;ContentInteractionEvent;partiel;6835
+OULAD;oucollaborate;SocialInteractionEvent;specifique;65793
+OULAD;oucontent;ContentInteractionEvent;direct;1963782
+OULAD;ouelluminate;SocialInteractionEvent;specifique;22360
+OULAD;ouwiki;SocialInteractionEvent;specifique;178165
+OULAD;page;ContentInteractionEvent;direct;47549
+OULAD;questionnaire;SelfAssessmentInteractionEvent;partiel;44905
+OULAD;quiz;SelfAssessmentInteractionEvent;partiel;914573
+OULAD;repeatactivity;ContentInteractionEvent;partiel;6
+OULAD;resource;ResourceConsultationEvent;direct;813185
+OULAD;sharedsubpage;NavigationEvent;direct;148
+OULAD;subpage;NavigationEvent;direct;1949898
+OULAD;url;ResourceConsultationEvent;direct;407716
+OULAD;completed;AssessmentEvent;direct;173912
+OULAD;registered;EnrollmentEvent;specifique;32593
+OULAD;unregistered;EnrollmentEvent;specifique;10072
+Jo Wilder;checkpoint / basic;ProgressionEvent;specifique;71028
+Jo Wilder;cutscene_click / basic;ContentInteractionEvent;direct;2703035
+Jo Wilder;map_click / basic;NavigationEvent;direct;46087
+Jo Wilder;map_click / close;InterfaceEvent;specifique;28623
+Jo Wilder;map_click / undefined;NavigationEvent;partiel;442532
+Jo Wilder;map_hover / basic;PassiveExplorationEvent;specifique;945159
+Jo Wilder;navigate_click / undefined;NavigationEvent;direct;11326433
+Jo Wilder;notebook_click / basic;ResourceConsultationEvent;direct;63416
+Jo Wilder;notebook_click / close;InterfaceEvent;specifique;235132
+Jo Wilder;notebook_click / next;ResourceConsultationEvent;direct;11607
+Jo Wilder;notebook_click / open;ResourceConsultationEvent;direct;235139
+Jo Wilder;notebook_click / prev;ResourceConsultationEvent;direct;19250
+Jo Wilder;notification_click / basic;ContentInteractionEvent;partiel;649001
+Jo Wilder;object_click / basic;ContentInteractionEvent;direct;1785270
+Jo Wilder;object_click / close;InterfaceEvent;specifique;412941
+Jo Wilder;object_hover / basic;PassiveExplorationEvent;specifique;120265
+Jo Wilder;object_hover / undefined;PassiveExplorationEvent;specifique;936820
+Jo Wilder;observation_click / basic;ContentInteractionEvent;direct;212355
+Jo Wilder;person_click / basic;ContentInteractionEvent;direct;6052853
+Jo Wilder;answered;AssessmentEvent;partiel;424116

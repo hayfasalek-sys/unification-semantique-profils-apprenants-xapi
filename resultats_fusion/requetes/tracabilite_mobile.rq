@@ -1,0 +1,19 @@
+PREFIX :     <http://memoire-hayfa.org/learner-ontology#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Scénario S3 pour la source mobile : d'un événement à son compte, à sa personne et à sa règle
+SELECT ?e ?compte ?personne ?verbe ?nom ?concept ?type ?justification
+WHERE {
+  ?e :hasPlatform/:platformName ?p ; :viaAccount ?compte ; :hasLearner ?personne ;
+     :sourceVerb ?verbe ; :sourceName ?nom ; a ?concept .
+  FILTER(STR(?p) = "MobileSimulee")
+  ?concept rdfs:subClassOf :LearningEvent .
+  ?r a :AlignmentRule ; :ruleSource ?src ; :ruleValue ?v ; :ruleName ?n ;
+     :targetConcept ?cible ; :alignmentType ?type ; :justification ?justification .
+  FILTER(STR(?src) = "MobileSimulee" && STR(?v) = STR(?verbe) && STR(?n) = STR(?nom)
+         && STR(?cible) = STRAFTER(STR(?concept), "#"))
+}
+LIMIT 5

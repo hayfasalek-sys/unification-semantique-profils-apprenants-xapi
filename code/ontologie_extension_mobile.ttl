@@ -1,0 +1,58 @@
+@prefix :     <http://memoire-hayfa.org/learner-ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# ===========================================================================
+# Extension de l'ontologie v5 : troisième source (application mobile SIMULÉE).
+#
+# À utiliser avec learner_ontology_v5.owl (script 10b), qui définit déjà le
+# modèle d'identité à trois niveaux : Learner (la personne), PlatformAccount
+# (l'identifiant de plateforme), LearningSession (la session), ainsi que
+# accountOf, viaAccount et la chaîne viaAccount o accountOf -> hasLearner.
+# Cette extension n'ajoute que ce qui est propre à la source mobile.
+# ===========================================================================
+
+<http://memoire-hayfa.org/learner-ontology/extension-mobile>
+    a owl:Ontology ;
+    rdfs:label "Extension v5 : source mobile simulée"@fr ;
+    rdfs:comment "Compte d'application mobile et propriétés propres à cette source. Les données de cette source sont synthétiques."@fr ;
+    owl:versionInfo "5.0" .
+
+# Rappel des classes et propriétés de la v5 utilisées ici (inchangées)
+:PlatformAccount a owl:Class .
+:accountOf       a owl:ObjectProperty .
+:viaAccount      a owl:ObjectProperty .
+
+# ---------------------------------------------------------------------------
+# Compte d'application : un identifiant de plateforme, pas une personne
+# ---------------------------------------------------------------------------
+:MobileAccount a owl:Class ;
+    rdfs:subClassOf :PlatformAccount ;
+    rdfs:label "Compte d'application mobile"@fr ;
+    rdfs:comment "Identifiant d'un apprenant dans l'application de révision. Il désigne une personne par accountOf : un étudiant lorsque le registre de l'établissement le permet, sinon un apprenant non identifié."@fr .
+
+# ---------------------------------------------------------------------------
+# Propriétés propres à la source simulée
+# ---------------------------------------------------------------------------
+:isSimulated a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "données simulées"@fr ;
+    rdfs:comment "Vrai pour toute plateforme ou tout événement issu de données synthétiques ; permet de les exclure de toute requête."@fr .
+
+:timestamp a owl:DatatypeProperty ;
+    rdfs:range xsd:dateTime ;
+    rdfs:comment "Horodatage absolu de la source. Conservé tel quel : il n'est pas converti en jour de module dans le graphe."@fr .
+
+:courseRef a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Module et présentation auxquels l'application rattache l'événement (par exemple AAA-2013J)."@fr .
+
+:statementId a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Identifiant de la déclaration xAPI d'origine."@fr .
+
+:scoreRaw    a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:comment "Score brut, dans l'échelle de la source (ici sur 10)."@fr .
+:scoreMax    a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:comment "Maximum de l'échelle de la source."@fr .
+:scoreScaled a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:comment "Score ramené entre 0 et 1, comparable d'une source à l'autre."@fr .

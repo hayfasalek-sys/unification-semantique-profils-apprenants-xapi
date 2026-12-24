@@ -1,0 +1,6 @@
+cas;evenements;triplets;attendu;obtenu;conforme;fichier
+1_graphe_trois_sources;28974;318130;cohérent;cohérent;True;
+2_sameAs_compte_personne;300;5268;incohérent;incohérent;True;
+3_compte_de_deux_etudiants;300;5270;incohérent;incohérent;True;
+4_evenement_de_deux_concepts;300;5268;incohérent;incohérent;True;
+5_session_traitee_comme_apprenant;300;5269;incohérent;incohérent;True;

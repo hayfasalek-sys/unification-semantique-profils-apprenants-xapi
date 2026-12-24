@@ -1,0 +1,67 @@
+PREFIX :     <http://memoire-hayfa.org/learner-ontology#>
+PREFIX fs:   <http://memoire-hayfa.org/shapes#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sh:   <http://www.w3.org/ns/shacl#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+[ rdf:type     sh:ValidationReport;
+  sh:conforms  false;
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Acc_test;
+                 sh:resultMessage              "I3 : un compte doit désigner au plus une personne";
+                 sh:resultPath                 :accountOf;
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:MaxCountConstraintComponent;
+                 sh:sourceShape                [] 
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Event_00e8c10d-d741-5846-a9e9-460dd8305d73;
+                 sh:resultMessage              "I2 : un événement doit avoir une et une seule personne (Learner)";
+                 sh:resultPath                 :hasLearner;
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:MaxCountConstraintComponent;
+                 sh:sourceShape                _:b0
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Event_00e8c10d-d741-5846-a9e9-460dd8305d73;
+                 sh:resultMessage              "I2 : un événement doit avoir une et une seule personne (Learner)";
+                 sh:resultPath                 :hasLearner;
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:ClassConstraintComponent;
+                 sh:sourceShape                _:b0;
+                 sh:value                      :GameSession_20090313571836404
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Event_000eaacf-cd5a-55ad-a21f-c567dc06b9f5;
+                 sh:resultMessage              "I8 : aucune règle d'alignement ne justifie le concept de cet événement";
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:SPARQLConstraintComponent;
+                 sh:sourceShape                fs:EvenementJustifieParUneRegle;
+                 sh:value                      :Event_000eaacf-cd5a-55ad-a21f-c567dc06b9f5
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Event_000161eb-6565-585f-96c9-a965726a18e1;
+                 sh:resultMessage              "I8 : aucune règle d'alignement ne justifie le concept de cet événement";
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:SPARQLConstraintComponent;
+                 sh:sourceShape                fs:EvenementJustifieParUneRegle;
+                 sh:value                      :Event_000161eb-6565-585f-96c9-a965726a18e1
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :GameSession_20090313571836404;
+                 sh:resultMessage              "I5 : hasLearner pointe vers une session ou un compte";
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:NotConstraintComponent;
+                 sh:sourceShape                fs:PasDeSessionCommePersonne;
+                 sh:value                      :GameSession_20090313571836404
+               ];
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  :Event_000eaacf-cd5a-55ad-a21f-c567dc06b9f5;
+                 sh:resultMessage              "I1 : l'événement doit relever d'exactement un concept commun";
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:SPARQLConstraintComponent;
+                 sh:sourceShape                fs:EvenementUnConcept;
+                 sh:value                      :Event_000eaacf-cd5a-55ad-a21f-c567dc06b9f5
+               ]
+] .

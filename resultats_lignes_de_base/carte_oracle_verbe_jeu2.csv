@@ -1,0 +1,13 @@
+verbe;concept
+answered;AssessmentEvent
+complete;AssessmentEvent
+completed;AssessmentEvent
+create;SocialInteractionEvent
+enrolled;EnrollmentEvent
+leave;EnrollmentEvent
+login;NavigationEvent
+receive;ResourceConsultationEvent
+start;SelfAssessmentInteractionEvent
+subscribed;HorsPerimetre
+toured;InterfaceEvent
+viewed;ContentInteractionEvent

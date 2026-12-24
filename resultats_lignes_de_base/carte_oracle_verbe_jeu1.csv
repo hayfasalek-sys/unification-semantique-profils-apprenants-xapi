@@ -1,0 +1,17 @@
+verbe;concept
+answered;AssessmentEvent
+checkpoint;ProgressionEvent
+completed;AssessmentEvent
+cutscene_click;ContentInteractionEvent
+interacted;ContentInteractionEvent
+map_click;NavigationEvent
+map_hover;PassiveExplorationEvent
+navigate_click;NavigationEvent
+notebook_click;ResourceConsultationEvent
+notification_click;ContentInteractionEvent
+object_click;ContentInteractionEvent
+object_hover;PassiveExplorationEvent
+observation_click;ContentInteractionEvent
+person_click;ContentInteractionEvent
+registered;EnrollmentEvent
+unregistered;EnrollmentEvent

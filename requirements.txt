@@ -1,0 +1,2 @@
+# Dépendances Python de tout le dépôt (Python 3.12 / 3.13)
+-r code/requirements.txt

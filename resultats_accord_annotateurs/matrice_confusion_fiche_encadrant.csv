@@ -1,0 +1,12 @@
+reference \ annotateur;NavigationEvent;ContentInteractionEvent;ResourceConsultationEvent;AssessmentEvent;SelfAssessmentInteractionEvent;SocialInteractionEvent;EnrollmentEvent;PassiveExplorationEvent;InterfaceEvent;ProgressionEvent;HORS_PERIMETRE
+NavigationEvent;5;2;1;0;0;0;0;0;2;0;0
+ContentInteractionEvent;0;9;0;0;0;0;0;0;1;0;3
+ResourceConsultationEvent;2;2;9;0;0;0;0;0;0;0;0
+AssessmentEvent;0;0;0;7;0;0;0;0;0;0;0
+SelfAssessmentInteractionEvent;0;1;0;0;5;0;0;0;0;0;0
+SocialInteractionEvent;0;0;0;0;0;7;0;0;0;0;0
+EnrollmentEvent;0;0;0;0;0;0;4;0;0;0;0
+PassiveExplorationEvent;0;0;0;0;0;0;0;3;0;0;0
+InterfaceEvent;0;0;0;0;0;0;0;0;5;0;0
+ProgressionEvent;0;0;0;0;0;0;0;0;0;2;0
+HORS_PERIMETRE;0;0;0;0;0;0;0;0;0;0;11

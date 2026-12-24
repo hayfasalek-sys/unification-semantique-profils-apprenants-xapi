@@ -1,0 +1,3617 @@
+@prefix : <http://memoire-hayfa.org/learner-ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Event_ChamiloReel_00e3fd5e209656b882b57a701008943f a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "00e3fd5e-2096-56b8-82b5-7a701008943f"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:34:44+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_025f3df454475b568f70c6dd2192665c a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "025f3df4-5447-5b56-8f70-c6dd2192665c"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:35:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_054dcc8414b05e33b4795bf91b256e28 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "054dcc84-14b0-5e33-b479-5bf91b256e28"^^xsd:string ;
+    :timestamp "2026-10-12T18:49:49+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_06c9d709c9885fb39e23160d50a5f7b0 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "06c9d709-c988-5fb3-9e23-160d50a5f7b0"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-12T19:34:20+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_07fd1e67cb2858a28c66676fb6ff7e77 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "07fd1e67-cb28-58a2-8c66-676fb6ff7e77"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T20:03:52+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_112bf487377958dc941680d76752c2fd a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=11&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "112bf487-3779-58dc-9416-80d76752c2fd"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:59+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_16e7d47515fd54e9834cee77198a8d11 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "16e7d475-15fd-54e9-834c-ee77198a8d11"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:03+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_197ebacb98215900ad8e2e689d8aafed a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "197ebacb-9821-5900-ad8e-2e689d8aafed"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:00+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_1c636d6842415e62b30dfd08d8b596b9 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "1c636d68-4241-5e62-b30d-fd08d8b596b9"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T20:04:01+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_229c034a16a4557ea331f593a5741380 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "229c034a-16a4-557e-a331-f593a5741380"^^xsd:string ;
+    :timestamp "2026-10-08T22:02:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_23e2d5e971de5012ac1e426e79f357ad a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "23e2d5e9-71de-5012-ac1e-426e79f357ad"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:34:57+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_272e3e2fec305c3cafa495ae792d6690 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "272e3e2f-ec30-5c3c-afa4-95ae792d6690"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:35:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_2a682c72b4005843a77396c217022304 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "2a682c72-b400-5843-a773-96c217022304"^^xsd:string ;
+    :timestamp "2026-10-24T12:33:53+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_2f5bcf23899457f68c7dc9774c2c99df a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "2f5bcf23-8994-57f6-8c7d-c9774c2c99df"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T19:33:50+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_343cb74ebef55705b14355fc71efc43d a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "343cb74e-bef5-5705-b143-55fc71efc43d"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:35:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_3ae5dd7990d252db975f26b258c8cc93 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "3ae5dd79-90d2-52db-975f-26b258c8cc93"^^xsd:string ;
+    :timestamp "2026-10-12T18:49:34+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_3ddadc424ae65765b9203275a8e09721 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "3ddadc42-4ae6-5765-b920-3275a8e09721"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_45d9025527825fb3b9cd452fc8d5b6e8 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "45d90255-2782-5fb3-b9cd-452fc8d5b6e8"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:08+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_485d5e42573a5e8f8329b02cf954163b a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "485d5e42-573a-5e8f-8329-b02cf954163b"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:52:15+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_48930455cef95c26960aa96007deb381 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "48930455-cef9-5c26-960a-a96007deb381"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:53:23+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_4c796e9c66a45f97b10cddaff92b7968 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "4c796e9c-66a4-5f97-b10c-ddaff92b7968"^^xsd:string ;
+    :timestamp "2026-10-18T14:18:52+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_4e1c1154f1f3541d87e09459573a4d5d a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "4e1c1154-f1f3-541d-87e0-9459573a4d5d"^^xsd:string ;
+    :timestamp "2026-10-08T22:02:31+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_515dc8e3de915a64a9342df0cf523038 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "515dc8e3-de91-5a64-a934-2df0cf523038"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:39+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_520eb0b7e7595655a0931951ac9cf8a6 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "520eb0b7-e759-5655-a093-1951ac9cf8a6"^^xsd:string ;
+    :timestamp "2026-10-15T15:51:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_521df013be535d5aba5cfcf0cbde6d7b a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "521df013-be53-5d5a-ba5c-fcf0cbde6d7b"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T19:34:19+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_56d4b945623d5fdaa3a78992b01fd9aa a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "56d4b945-623d-5fda-a3a7-8992b01fd9aa"^^xsd:string ;
+    :timestamp "2026-10-08T22:02:26+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_64b757f9f82f520987e11a32f33b3b34 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 10.0 ;
+    :scoreScaled 0.5 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "64b757f9-f82f-5209-87e1-1a32f33b3b34"^^xsd:string ;
+    :timestamp "2026-10-12T20:04:11+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_6549da965f0a5b528718bbda2cce3437 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "6549da96-5f0a-5b52-8718-bbda2cce3437"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:34:30+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_671a78c9a95c5971ac12dc735c8eace2 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=12&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "671a78c9-a95c-5971-ac12-dc735c8eace2"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:36:00+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_67656b1a5cce58eeb2a998f777d01fa7 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "67656b1a-5cce-58ee-b2a9-98f777d01fa7"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:39+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_687e2a65a66d51f3978bbb699bb365c7 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "687e2a65-a66d-51f3-978b-bb699bb365c7"^^xsd:string ;
+    :timestamp "2026-10-08T22:19:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_6b068bae3a195c3da967a1295f869bb5 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "6b068bae-3a19-5c3d-a967-a1295f869bb5"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:34:34+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_6b7f6a7f1627591a993823c82500d40f a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "6b7f6a7f-1627-591a-9938-23c82500d40f"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_6c2b87b273265224a449d667b83130e4 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "6c2b87b2-7326-5224-a449-d667b83130e4"^^xsd:string ;
+    :timestamp "2026-10-15T15:45:29+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_6d401b35afbd5454b71e914b0541fc37 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 20.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "6d401b35-afbd-5454-b71e-914b0541fc37"^^xsd:string ;
+    :timestamp "2026-10-21T08:36:01+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_73219c72c25352ab9c058fe477bf30ec a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=10&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "73219c72-c253-52ab-9c05-8fe477bf30ec"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:18+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_75e9b9d1abca5104b50618cf82c41f0b a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "75e9b9d1-abca-5104-b506-18cf82c41f0b"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-18T14:38:38+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_780dc36e8f495eaa833e6d2402eb2f10 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "780dc36e-8f49-5eaa-833e-6d2402eb2f10"^^xsd:string ;
+    :timestamp "2026-10-18T14:37:08+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_7dad487d41a25427b6881a4f3aead9c2 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "7dad487d-41a2-5427-b688-1a4f3aead9c2"^^xsd:string ;
+    :timestamp "2026-10-12T20:03:41+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_8747c4c4cbb955c1917a7a76a277b1f3 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "8747c4c4-cbb9-55c1-917a-7a76a277b1f3"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:18+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_88700bef3e3758438d633caad90cda0f a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "88700bef-3e37-5843-8d63-3caad90cda0f"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:59+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_888e70ad48ff5500ae19a43def9edb16 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "888e70ad-48ff-5500-ae19-a43def9edb16"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-18T14:37:56+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_8be881e4d9e958a1ad3481ccc61cd5d7 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "8be881e4-d9e9-58a1-ad34-81ccc61cd5d7"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:37+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_8f564fdf008956168dfcd67210a6d284 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "8f564fdf-0089-5616-8dfc-d67210a6d284"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:38:39+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_9058f4900bde560c9effe934891bc1a7 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "9058f490-0bde-560c-9eff-e934891bc1a7"^^xsd:string ;
+    :timestamp "2026-10-08T21:51:21+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_9269c0b69431553d8f453b143f1b30cd a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 20.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "9269c0b6-9431-553d-8f45-3b143f1b30cd"^^xsd:string ;
+    :timestamp "2026-10-15T15:57:33+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_92f46d1ea1e15dbd8d4b8f0b98149a4b a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "92f46d1e-a1e1-5dbd-8d4b-8f0b98149a4b"^^xsd:string ;
+    :timestamp "2026-10-21T08:34:26+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_95ffdf35e0555bcbbe83fb544a070839 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "95ffdf35-e055-5bcb-be83-fb544a070839"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:57:32+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_96a0cfc886805189be369ad22ccf0bc3 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=12&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "96a0cfc8-8680-5189-be36-9ad22ccf0bc3"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:50+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_97d25b74c3365665ba265ab50deacc75 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "97d25b74-c336-5665-ba26-5ab50deacc75"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-12T20:03:56+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_994c53d9fde65fee8dfedd38f9798e96 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "994c53d9-fde6-5fee-8dfe-dd38f9798e96"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:35:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_9c317877a6e5577da14461e2cb8705b6 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "9c317877-a6e5-577d-a144-61e2cb8705b6"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_a56b71e71803511f8ebc57b895226544 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "a56b71e7-1803-511f-8ebc-57b895226544"^^xsd:string ;
+    :timestamp "2026-10-12T18:55:13+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_ab4d3829d5e55dd195fce530be77b437 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "ab4d3829-d5e5-5dd1-95fc-e530be77b437"^^xsd:string ;
+    :timestamp "2026-10-21T08:30:44+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_acc3846f420f5dbdbf5dfaab5214eb5f a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "acc3846f-420f-5dbd-bf5d-faab5214eb5f"^^xsd:string ;
+    :timestamp "2026-10-12T18:55:10+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_b095ac03c64e537898cc02f77c3ba41f a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "b095ac03-c64e-5378-98cc-02f77c3ba41f"^^xsd:string ;
+    :timestamp "2026-10-13T21:43:52+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_b12e30e567585576a3e65498697857b1 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 15.0 ;
+    :scoreScaled 0.75 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "b12e30e5-6758-5576-a3e6-5498697857b1"^^xsd:string ;
+    :timestamp "2026-10-12T19:34:21+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_b360f999db2457839accc5487c63633d a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "b360f999-db24-5783-9acc-c5487c63633d"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:35:01+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_b5fe1936800e5cf482e3ed2023978b8a a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "b5fe1936-800e-5cf4-82e3-ed2023978b8a"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-12T20:04:10+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_ba16a7d59f95580ba38bb393b496369f a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "ba16a7d5-9f95-580b-a38b-b393b496369f"^^xsd:string ;
+    :timestamp "2026-10-12T20:03:40+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_baa305f2f00e5f12a21c07b902a401ff a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "baa305f2-f00e-5f12-a21c-07b902a401ff"^^xsd:string ;
+    :timestamp "2026-10-12T18:50:00+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_bb8cd7a2d8795ddf8a8729dcac4d61e9 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "bb8cd7a2-d879-5ddf-8a87-29dcac4d61e9"^^xsd:string ;
+    :timestamp "2026-10-08T22:30:49+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_bd1c98fe8add5175b226b3ecc9087ab9 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "bd1c98fe-8add-5175-b226-b3ecc9087ab9"^^xsd:string ;
+    :timestamp "2026-10-08T22:16:53+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_bf38fa55bc1e51b0afab8dcf35e35556 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "bf38fa55-bc1e-51b0-afab-8dcf35e35556"^^xsd:string ;
+    :timestamp "2026-10-12T18:49:39+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_c2ac9d7e44ed51269d94d03e6fbc8cd8 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 20.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "c2ac9d7e-44ed-5126-9d94-d03e6fbc8cd8"^^xsd:string ;
+    :timestamp "2026-10-24T12:35:06+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_c9e681a786d154e5816cf2e1e7a7c55e a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=11&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "c9e681a7-86d1-54e5-816c-f2e1e7a7c55e"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:37+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_d3b92d2837ce56469e7c9eb1fb74993c a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d3b92d28-37ce-5646-9e7c-9eb1fb74993c"^^xsd:string ;
+    :timestamp "2026-10-16T17:01:24+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_d9294d72a48653aca273cb9f4f4a619e a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "d9294d72-a486-53ac-a273-cb9f4f4a619e"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T19:33:36+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_dad718464ee955ddba88367961442c26 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=10&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "dad71846-4ee9-55dd-ba88-367961442c26"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:35:59+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_de26c6d7ad8157e7af97f89f221cf347 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "de26c6d7-ad81-57e7-af97-f89f221cf347"^^xsd:string ;
+    :timestamp "2026-10-12T20:16:43+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Event_ChamiloReel_e3c89a4dccdc5335b7272cf4d7724363 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "e3c89a4d-ccdc-5335-b727-2cf4d7724363"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:57:15+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_e5f156cd356b59d5b05d642fb91125ac a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 5.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "e5f156cd-356b-59d5-b05d-642fb91125ac"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T19:34:04+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_e6b944e3444e580daa799cd32c32c46a a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "e6b944e3-444e-580d-aa79-9cd32c32c46a"^^xsd:string ;
+    :timestamp "2026-10-12T18:49:44+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_e7934dd9cce650e6b80bca57da4b79c9 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/exercise/overview.php?exerciseId=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 20.0 ;
+    :scoreRaw 15.0 ;
+    :scoreScaled 0.75 ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "complete"^^xsd:string ;
+    :statementId "e7934dd9-cce6-50e6-b80b-ca57da4b79c9"^^xsd:string ;
+    :timestamp "2026-10-18T14:38:40+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_f262e789be7958db9437a4dc91c54389 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/xapi/quiz/?question=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :scoreMax 5.0 ;
+    :scoreRaw 0.0 ;
+    :scoreScaled 0.0 ;
+    :sourceName "question"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "f262e789-be79-58db-9437-a4dc91c54389"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-12T19:34:16+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_f923b346b74e5b23b0d39b368b77076d a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "f923b346-b74e-5b23-b0d3-9b368b77076d"^^xsd:string ;
+    :timestamp "2026-10-12T18:49:51+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_ChamiloReel_ffbd32156dc1536d9480888290c309fd a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8082/courses/PYTHONPOURLANALYSEDEDONNEES/index.php?id_session=0&gidReq=0"^^xsd:string ;
+    :hasActivity <http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_ChamiloReel ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "ffbd3215-6dc1-536d-9480-888290c309fd"^^xsd:string ;
+    :timestamp "2026-10-22T14:22:12+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_ChamiloReel_mbox_e352454f8028 .
+
+:Event_MoodleReel_02a3eaadddeb460bb1a0e175eb42214c a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_9fade6ca05245006a0181fde9fe15628 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "02a3eaad-ddeb-460b-b1a0-e175eb42214c"^^xsd:string ;
+    :timestamp "2026-10-21T08:27:03+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_03b24faa980e42f589158d486908ae83 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_c8dedaaff2cb5146b70da5b7ee924f0c ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "03b24faa-980e-42f5-8915-8d486908ae83"^^xsd:string ;
+    :timestamp "2026-10-08T14:24:19+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_076cb2019d384e49807a05e464a76a56 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=3&cmid=8> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :scoreMax 10.0 ;
+    :scoreRaw 10.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "completed"^^xsd:string ;
+    :statementId "076cb201-9d38-4e49-807a-05e464a76a56"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_0f59ce2a6bfe46bd8e715a30b6085862 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_8a3836a4299a517e822a13aefbdead90 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "0f59ce2a-6bfe-46bd-8e71-5a30b6085862"^^xsd:string ;
+    :timestamp "2026-10-19T08:29:00+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_104783673a9747eaac8fcb198fe066dd a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1131cd5009755575ba31ec48b6625669 ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "10478367-3a97-47ea-ac8f-cb198fe066dd"^^xsd:string ;
+    :timestamp "2026-10-08T14:10:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_10d0879e276f4ba7aab6c22a06aa8d24 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6b8ab119af55400b20a4ef5aaaf3f58 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "10d0879e-276f-4ba7-aab6-c22a06aa8d24"^^xsd:string ;
+    :timestamp "2026-10-22T11:15:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_14aee19889dd481595c27b16894ed5ee a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_a96aacdddd045ff5a539acf757edfe17 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "14aee198-89dd-4815-95c2-7b16894ed5ee"^^xsd:string ;
+    :timestamp "2026-10-12T18:45:22+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_17304d2f00c149f8b249557966cc2d5f a :EnrollmentEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1c46192337cc578d8809e1035752557a ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "enrolled"^^xsd:string ;
+    :statementId "17304d2f-00c1-49f8-b249-557966cc2d5f"^^xsd:string ;
+    :timestamp "2026-10-08T15:28:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_191c698eb3684ffb8946f739b903a700 a :EnrollmentEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1c46192337cc578d8809e1035752557a ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "leave"^^xsd:string ;
+    :statementId "191c698e-b368-4ffb-8946-f739b903a700"^^xsd:string ;
+    :timestamp "2026-10-08T15:28:22+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_1a7efa541bb1482584f67776f2f667f5 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "1a7efa54-1bb1-4825-84f6-7776f2f667f5"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_1a88538d49464672abd85f70aee62db9 a :EnrollmentEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_f54ef48e9dc65a95ae32963a4bcaad1c ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "enrolled"^^xsd:string ;
+    :statementId "1a88538d-4946-4672-abd8-5f70aee62db9"^^xsd:string ;
+    :timestamp "2026-10-08T10:36:13+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_1e93f44393f5499592d5c401fe45110f a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=3> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_56fea94e4af154438b02994ca9d1b47b ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "1e93f443-93f5-4995-92d5-c401fe45110f"^^xsd:string ;
+    :timestamp "2026-10-08T14:17:49+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_21ba76b57f1240c8b3bf93574a8838b9 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/discuss.php?d=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7c3666cdc4f85d9293146b102ba9a98e ;
+    :isSimulated false ;
+    :sourceName "discussion"^^xsd:string ;
+    :sourceVerb "create"^^xsd:string ;
+    :statementId "21ba76b5-7f12-40c8-b3bf-93574a8838b9"^^xsd:string ;
+    :timestamp "2026-10-20T08:39:56+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_21ce06afce8d451c9713eb9618130a66 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_a96aacdddd045ff5a539acf757edfe17 ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "21ce06af-ce8d-451c-9713-eb9618130a66"^^xsd:string ;
+    :timestamp "2026-10-12T18:45:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_2377022ecc2c4fa5bd0c6fdcbde0283b a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=14> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "2377022e-cc2c-4fa5-bd0c-6fdcbde0283b"^^xsd:string ;
+    :timestamp "2026-10-24T12:37:54+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_239e58c98710497cbb624e2fb43cf0c6 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_42f6e4d2f8195c14a42f2db0235497bc ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "239e58c9-8710-497c-bb62-4e2fb43cf0c6"^^xsd:string ;
+    :timestamp "2026-10-19T08:31:20+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_24b99f526cfd40cca80d3e12987dfb0c a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1c46192337cc578d8809e1035752557a ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "24b99f52-6cfd-40cc-a80d-3e12987dfb0c"^^xsd:string ;
+    :timestamp "2026-10-08T15:26:29+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_24c55626ffd04c84906122fccd0f0a68 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=8> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_187d6315ca7352b3a31930068ecbfc84 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "24c55626-ffd0-4c84-9061-22fccd0f0a68"^^xsd:string ;
+    :timestamp "2026-10-18T14:18:31+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_27f5b4a87ebd44d19755d46755cf6af7 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6b8ab119af55400b20a4ef5aaaf3f58 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "27f5b4a8-7ebd-44d1-9755-d46755cf6af7"^^xsd:string ;
+    :timestamp "2026-10-22T11:16:27+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_29e16955870349409965af1307a61a50 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=11> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_81b14b08bc965f269a1352bffee5c4ce ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "29e16955-8703-4940-9965-af1307a61a50"^^xsd:string ;
+    :timestamp "2026-10-08T15:04:12+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_2a57bf18b4c6404ebcfed73def84cdc8 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_a1b18e63e8a35bfc952b815c76ba2581 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "2a57bf18-b4c6-404e-bcfe-d73def84cdc8"^^xsd:string ;
+    :timestamp "2026-10-24T12:32:27+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_33a93ff36d3c44ae810b11e15ac72aa3 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "33a93ff3-6d3c-44ae-810b-11e15ac72aa3"^^xsd:string ;
+    :timestamp "2026-10-12T18:43:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_35a33a0349c24641ab60ee0d0b756d18 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "35a33a03-49c2-4641-ab60-ee0d0b756d18"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_376d4e6ce28047a1bbfb52e1af928e8a a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_347ceeaf53f251b8bd003c0c2cd62e70 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "376d4e6c-e280-47a1-bbfb-52e1af928e8a"^^xsd:string ;
+    :timestamp "2026-10-14T07:18:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3843f4a3337049ae931d83efe6cf1e7a a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=1> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "3843f4a3-3370-49ae-931d-83efe6cf1e7a"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3913c215c3634d799a21c6daa65819b6 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=11&id=15> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "3913c215-c363-4d79-9a21-c6daa65819b6"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_39985fd4be8445d4bdb41b0b4f61c182 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=2&cmid=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :scoreMax 10.0 ;
+    :scoreRaw 10.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "completed"^^xsd:string ;
+    :statementId "39985fd4-be84-45d4-bdb4-1b0b4f61c182"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3a93f462fbc6447aa84dd83a2ec0b63a a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=1> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "3a93f462-fbc6-447a-a84d-d83a2ec0b63a"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3b8b57bd212c49f3a87dad9ee36cbb4c a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_15de07498d5c56f9bc0627da5b0b0fc1 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "3b8b57bd-212c-49f3-a87d-ad9ee36cbb4c"^^xsd:string ;
+    :timestamp "2026-10-13T21:42:34+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3be2d1dc6042449e959131809b7c7d31 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=1> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "3be2d1dc-6042-449e-9591-31809b7c7d31"^^xsd:string ;
+    :timestamp "2026-10-12T18:44:42+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_3ca5fd44f3b441a19103aa0008d3c27f a :InterfaceEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/my/courses.php> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d01494aa54015f87a119722767818cfb ;
+    :isSimulated false ;
+    :sourceName "sans_type"^^xsd:string ;
+    :sourceVerb "toured"^^xsd:string ;
+    :statementId "3ca5fd44-f3b4-41a1-9103-aa0008d3c27f"^^xsd:string ;
+    :timestamp "2026-10-08T16:20:29+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_405ff84072cd4a60998e73c114faee4f a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/review.php?attempt=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "review"^^xsd:string ;
+    :sourceVerb "receive"^^xsd:string ;
+    :statementId "405ff840-72cd-4a60-998e-73c114faee4f"^^xsd:string ;
+    :timestamp "2026-10-24T12:37:26+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_4217c68c79ec4eee8680ea0a2703e653 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_15de07498d5c56f9bc0627da5b0b0fc1 ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "4217c68c-79ec-4eee-8680-ea0a2703e653"^^xsd:string ;
+    :timestamp "2026-10-13T21:42:36+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_437259c31bf844b38da5a42a861d25b9 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_9f7ae3ff78ad551a973a2ea43bafaf6d ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "437259c3-1bf8-44b3-8da5-a42a861d25b9"^^xsd:string ;
+    :timestamp "2026-10-17T09:41:02+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_4a63e4ba9ffd48bba045f7f49c42d725 a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/review.php?attempt=1> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "review"^^xsd:string ;
+    :sourceVerb "receive"^^xsd:string ;
+    :statementId "4a63e4ba-9ffd-48bb-a045-f7f49c42d725"^^xsd:string ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_4d7dcf98e2534927a84ac3dcfba8a889 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=11&id=12> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "4d7dcf98-e253-4927-a84a-c3dcfba8a889"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_4f764617781e41f8a6543be5022a5da8 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_947be8550983566fa111d0eded36207e ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "4f764617-781e-41f8-a654-3be5022a5da8"^^xsd:string ;
+    :timestamp "2026-10-12T20:18:46+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_501c4d03bc524728859f6dca6359b5cc a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=14&id=20> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "501c4d03-bc52-4728-859f-6dca6359b5cc"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_5048f051cafb42e7be703460eab2ba44 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=14&id=18> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "5048f051-cafb-42e7-be70-3460eab2ba44"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_5349dbc7e17542dea891e0ae96e909de a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=8&id=8> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "5349dbc7-e175-42de-a891-e0ae96e909de"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_552b8d9220e24c7db62978be48b67224 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2abea6eadf56577d85220331aeda1fd4 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "552b8d92-20e2-4c7d-b629-78be48b67224"^^xsd:string ;
+    :timestamp "2026-10-08T15:38:31+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_553ef30c27044ffabdd291eb05756aac a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/resource/view.php?id=13> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b125d3ea020f57c8a33202885b99e536 ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "553ef30c-2704-4ffa-bdd2-91eb05756aac"^^xsd:string ;
+    :timestamp "2026-10-23T08:17:03+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_563b1413cc0a4f57a2f40126434c773e a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=5&cmid=14> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :scoreMax 10.0 ;
+    :scoreRaw 6.0 ;
+    :scoreScaled 0.2 ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "completed"^^xsd:string ;
+    :statementId "563b1413-cc0a-4f57-a2f4-0126434c773e"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_5889b71f59c241ec980c5ec723932a00 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/discuss.php?d=1> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_a96aacdddd045ff5a539acf757edfe17 ;
+    :isSimulated false ;
+    :sourceName "discussion"^^xsd:string ;
+    :sourceVerb "create"^^xsd:string ;
+    :statementId "5889b71f-59c2-41ec-980c-5ec723932a00"^^xsd:string ;
+    :timestamp "2026-10-12T18:47:58+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_58c7678429f443cdb2056286d1eebea3 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_15de07498d5c56f9bc0627da5b0b0fc1 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "58c76784-29f4-43cd-b205-6286d1eebea3"^^xsd:string ;
+    :timestamp "2026-10-13T21:42:03+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_5b51948f7d4a45beb5cb5b8bfef1892c a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/url/view.php?id=4> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "link"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "5b51948f-7d4a-45be-b5cb-5b8bfef1892c"^^xsd:string ;
+    :timestamp "2026-10-12T18:42:47+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_5d79aaa3937140d89347caacd5a9c333 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=1&cmid=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :scoreMax 10.0 ;
+    :scoreRaw 10.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "completed"^^xsd:string ;
+    :statementId "5d79aaa3-9371-40d8-9347-caacd5a9c333"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_63417b973cd440f381e0e77bb01dcba5 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2abea6eadf56577d85220331aeda1fd4 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "63417b97-3cd4-40f3-81e0-e77bb01dcba5"^^xsd:string ;
+    :timestamp "2026-10-08T15:38:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_6731e76b43274e09bbafc20eeecd0e00 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_72a35fbecf1a583b8c3b7fffa06e110a ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "6731e76b-4327-4e09-bbaf-c20eeecd0e00"^^xsd:string ;
+    :timestamp "2026-10-08T16:19:17+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_6883393c742146d3b178fb3754a3526e a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=11> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_ad6f6094823151a2be3b226058af03ea ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "6883393c-7421-46d3-b178-fb3754a3526e"^^xsd:string ;
+    :timestamp "2026-10-21T08:30:20+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_6b3e511d923f4765afc27929e5cf6652 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "6b3e511d-923f-4765-afc2-7929e5cf6652"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_6b494ac9da474562a9504cdf8ac9ff30 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=4> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "6b494ac9-da47-4562-a950-4cdf8ac9ff30"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_6b65fc1727e24a22b1f8d2dab8857755 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_764f7130c1d45bcb871a1bafde6c263d ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "6b65fc17-27e2-4a22-b1f8-d2dab8857755"^^xsd:string ;
+    :timestamp "2026-10-17T09:41:15+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_70224d1d660346f58133614f4028a32b a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=2&cmid=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_59d79df7497b5f2c9e37936ffc7826b3 ;
+    :isSimulated false ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "start"^^xsd:string ;
+    :statementId "70224d1d-6603-46f5-8133-614f4028a32b"^^xsd:string ;
+    :timestamp "2026-10-15T15:50:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_7132f29ac11f40e68a2de8dc9331f74c a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/resource/view.php?id=7> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_947be8550983566fa111d0eded36207e ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "7132f29a-c11f-40e6-8a2d-e8dc9331f74c"^^xsd:string ;
+    :timestamp "2026-10-12T20:18:59+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_72fcc720b233417591dedb11e350abe4 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=8&id=6> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "72fcc720-b233-4175-91de-db11e350abe4"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_73984f319ae44d97af2fc4b33e603ea2 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=1&cmid=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "start"^^xsd:string ;
+    :statementId "73984f31-9ae4-4d97-af2f-c4b33e603ea2"^^xsd:string ;
+    :timestamp "2026-10-12T18:43:13+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_77662b21c22c4e8985d236e3997ec90b a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_4f465d1ffb995c7cb619b112183cbb50 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "77662b21-c22c-4e89-85d2-36e3997ec90b"^^xsd:string ;
+    :timestamp "2026-10-18T14:16:29+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_79b0f3afa1534550923e861f9557b64b a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_947be8550983566fa111d0eded36207e ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "79b0f3af-a153-4550-923e-861f9557b64b"^^xsd:string ;
+    :timestamp "2026-10-12T20:18:39+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_7fc4c664e5174bed8c5db7ed4148a63a a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_775cb2ce59cb5e2487223e222bfef837 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "7fc4c664-e517-4bed-8c5d-b7ed4148a63a"^^xsd:string ;
+    :timestamp "2026-10-12T18:41:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_814a7c5d96af4357aaf98cbf099ee12a a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/discuss.php?d=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b19076b056e354f4a0157d73f9076dae ;
+    :isSimulated false ;
+    :sourceName "discussion"^^xsd:string ;
+    :sourceVerb "create"^^xsd:string ;
+    :statementId "814a7c5d-96af-4357-aaf9-8cbf099ee12a"^^xsd:string ;
+    :timestamp "2026-10-21T08:36:30+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_826aca8ee2ed43dcace045aa430a09d2 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_56bbe3af60035570b71bf398d6b02d40 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "826aca8e-e2ed-43dc-ace0-45aa430a09d2"^^xsd:string ;
+    :timestamp "2026-10-16T16:40:57+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_82e44e414fd84ace81a698cc4473b4f5 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_c8dedaaff2cb5146b70da5b7ee924f0c ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "82e44e41-4fd8-4ace-81a6-98cc4473b4f5"^^xsd:string ;
+    :timestamp "2026-10-08T14:25:16+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_8354ee2999ea43e79ccf4958d65530cb a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=14> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_f5836e853d465dc9bf3bd9c4c7f9c96d ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "8354ee29-99ea-43e7-9ccf-4958d65530cb"^^xsd:string ;
+    :timestamp "2026-10-08T15:09:06+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_856b21be73f549968d3f1d757d41d5bc a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=8> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b87451d10fed56168c076fabdc09961f ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "856b21be-73f5-4996-8d3f-1d757d41d5bc"^^xsd:string ;
+    :timestamp "2026-10-08T14:54:31+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_86bb44cbfe5248cf93b8f10b4f32131a a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_f54ef48e9dc65a95ae32963a4bcaad1c ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "86bb44cb-fe52-48cf-93b8-f10b4f32131a"^^xsd:string ;
+    :timestamp "2026-10-08T10:36:14+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_8b600115e208442daa6ce30168a6856d a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "8b600115-e208-442d-aa6c-e30168a6856d"^^xsd:string ;
+    :timestamp "2026-10-12T18:44:20+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_8f0f685e6bcf45dbac404c921d9cac4d a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=12> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6b8ab119af55400b20a4ef5aaaf3f58 ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "8f0f685e-6bcf-45db-ac40-4c921d9cac4d"^^xsd:string ;
+    :timestamp "2026-10-22T11:16:36+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_90a1cbe1faef44dcb90b231fa908c9f2 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_c8dedaaff2cb5146b70da5b7ee924f0c ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "90a1cbe1-faef-44dc-b90b-231fa908c9f2"^^xsd:string ;
+    :timestamp "2026-10-08T14:25:40+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_90ce2b723ed345058fcfe0b3736a4619 a :InterfaceEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_f54ef48e9dc65a95ae32963a4bcaad1c ;
+    :isSimulated false ;
+    :sourceName "sans_type"^^xsd:string ;
+    :sourceVerb "toured"^^xsd:string ;
+    :statementId "90ce2b72-3ed3-4505-8fcf-e0b3736a4619"^^xsd:string ;
+    :timestamp "2026-10-08T10:36:23+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_94cb83b5ad0c4f46a89b8978a0a3d765 a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/url/view.php?id=4> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_347ceeaf53f251b8bd003c0c2cd62e70 ;
+    :isSimulated false ;
+    :sourceName "link"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "94cb83b5-ad0c-4f46-a89b-8978a0a3d765"^^xsd:string ;
+    :timestamp "2026-10-14T07:19:01+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_98c334bed2d84ce2bf2ef4305ce7a736 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b125d3ea020f57c8a33202885b99e536 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "98c334be-d2d8-4ce2-bf2e-f4305ce7a736"^^xsd:string ;
+    :timestamp "2026-10-23T08:16:43+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_9b31ce432e0f44a99b339f186608a500 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=14&id=16> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "9b31ce43-2e0f-44a9-9b33-9f186608a500"^^xsd:string ;
+    :success false ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_9d2dbe5a4bf3434e9c927d9162489a97 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "9d2dbe5a-4bf3-434e-9c92-7d9162489a97"^^xsd:string ;
+    :timestamp "2026-10-15T15:59:57+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_9d5b2ce80734459db1873e16f9ac2287 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "9d5b2ce8-0734-459d-b187-3e16f9ac2287"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_9e45966fc36841cca2e90c66c77f6bcc a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=11&id=14> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "9e45966f-c368-41cc-a2e9-0c66c77f6bcc"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a00d012b22da45bb9b74d130b09c96c7 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7c3666cdc4f85d9293146b102ba9a98e ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "a00d012b-22da-45bb-9b74-d130b09c96c7"^^xsd:string ;
+    :timestamp "2026-10-20T08:39:57+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a04b990f16c2426aaf029e8c84a73974 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=14&id=17> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "a04b990f-16c2-426a-af02-9e8c84a73974"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a05219bdb4e844a3a988f14ff3f62826 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=6> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_947be8550983566fa111d0eded36207e ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "a05219bd-b4e8-44a3-a988-f14ff3f62826"^^xsd:string ;
+    :timestamp "2026-10-12T20:18:54+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a2c8def1e7ba4355944f4a6098a8ed6d a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=5&cmid=14> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_0322d45561d956bdba2ac88cea2213d3 ;
+    :isSimulated false ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "start"^^xsd:string ;
+    :statementId "a2c8def1-e7ba-4355-944f-4a6098a8ed6d"^^xsd:string ;
+    :timestamp "2026-10-24T12:35:30+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a455979147cc4ad482c01aae07830b3d a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "a4559791-47cc-4ad4-82c0-1aae07830b3d"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a4649e2a2f8c4024b83ea8bb56577fb5 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7a541960fffb5ea6ab2e63318b8d236f ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "a4649e2a-2f8c-4024-b83e-a8bb56577fb5"^^xsd:string ;
+    :timestamp "2026-10-08T15:37:10+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_a5304285f38348a8a9080cf8099dac0d a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=4&cmid=11> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_ad6f6094823151a2be3b226058af03ea ;
+    :isSimulated false ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "start"^^xsd:string ;
+    :statementId "a5304285-f383-48a8-a908-0cf8099dac0d"^^xsd:string ;
+    :timestamp "2026-10-21T08:30:23+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_a88277c8ed8f442c8a242ed28a9031b0 a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/review.php?attempt=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "review"^^xsd:string ;
+    :sourceVerb "receive"^^xsd:string ;
+    :statementId "a88277c8-ed8f-442c-8a24-2ed28a9031b0"^^xsd:string ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ae085fdb2d71442e96f51f8d9668edbd a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "ae085fdb-2d71-442e-96f5-1f8d9668edbd"^^xsd:string ;
+    :timestamp "2026-10-12T18:42:17+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_afd5801fcd6742cab1d2ede25654e31e a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_347ceeaf53f251b8bd003c0c2cd62e70 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "afd5801f-cd67-42ca-b1d2-ede25654e31e"^^xsd:string ;
+    :timestamp "2026-10-14T07:18:56+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b25077d6dc4a4f56a2ae10a936a2f931 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_0322d45561d956bdba2ac88cea2213d3 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "b25077d6-dc4a-4f56-a2ae-10a936a2f931"^^xsd:string ;
+    :timestamp "2026-10-24T12:35:20+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b292237bffc84527ac50566f5f4845e0 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "b292237b-ffc8-4527-ac50-566f5f4845e0"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b2b9051f01264d06be988d6cde646a93 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2abea6eadf56577d85220331aeda1fd4 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "b2b9051f-0126-4d06-be98-8d6cde646a93"^^xsd:string ;
+    :timestamp "2026-10-08T15:38:35+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_b2e140bcf0744b10ae14805ffb588005 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_23e945f3663152e3b9187e517eb181ea ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "b2e140bc-f074-4b10-ae14-805ffb588005"^^xsd:string ;
+    :timestamp "2026-10-16T17:03:57+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b4db7957da69476db71c529904b1f1a8 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1a3dbd5c9f0756838d1ac6f6c3121543 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "b4db7957-da69-476d-b71c-529904b1f1a8"^^xsd:string ;
+    :timestamp "2026-10-15T15:44:41+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b90513e97e504db3a802f9b5766a2a40 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=4&cmid=11> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :scoreMax 10.0 ;
+    :scoreRaw 10.0 ;
+    :scoreScaled 1.0 ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "completed"^^xsd:string ;
+    :statementId "b90513e9-7e50-4db3-a802-f9b5766a2a40"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_b93016c3299d4adaaf20079f6d753ce4 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=8&id=10> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "b93016c3-299d-4ada-af20-079f6d753ce4"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ba73956f35194d319cb700bfd435a352 a :InterfaceEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/my/> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_72a35fbecf1a583b8c3b7fffa06e110a ;
+    :isSimulated false ;
+    :sourceName "sans_type"^^xsd:string ;
+    :sourceVerb "toured"^^xsd:string ;
+    :statementId "ba73956f-3519-4d31-9cb7-00bfd435a352"^^xsd:string ;
+    :timestamp "2026-10-08T16:19:21+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_bdb14833537c4d7d9c14145a184d8c7a a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7c3666cdc4f85d9293146b102ba9a98e ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "bdb14833-537c-4d7d-9c14-145a184d8c7a"^^xsd:string ;
+    :timestamp "2026-10-20T08:39:22+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_bf51a267bfc044adb3e6e3e6904c1f57 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7a541960fffb5ea6ab2e63318b8d236f ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "bf51a267-bfc0-44ad-b3e6-e3e6904c1f57"^^xsd:string ;
+    :timestamp "2026-10-08T15:37:54+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_c5bd8b4cc1b24412a987b6b695c2e630 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_9114a7389f9c5c5da0361e1ade72ab9e ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "c5bd8b4c-c1b2-4412-a987-b6b695c2e630"^^xsd:string ;
+    :timestamp "2026-10-17T10:06:33+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_c87bd292b0d04e24bb785f16ab5e4968 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/attempt.php?attempt=3&cmid=8> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_187d6315ca7352b3a31930068ecbfc84 ;
+    :isSimulated false ;
+    :sourceName "attempt"^^xsd:string ;
+    :sourceVerb "start"^^xsd:string ;
+    :statementId "c87bd292-b0d0-4e24-bb78-5f16ab5e4968"^^xsd:string ;
+    :timestamp "2026-10-18T14:18:34+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_c8ab3a8b045c4ba294154addae816410 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_ad6f6094823151a2be3b226058af03ea ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "c8ab3a8b-045c-4ba2-9415-4addae816410"^^xsd:string ;
+    :timestamp "2026-10-21T08:30:12+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ca76271328144eba877c9b928cd43bd8 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_0b94c1a665705f15b40f42427d337cca ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "ca762713-2814-4eba-877c-9b928cd43bd8"^^xsd:string ;
+    :timestamp "2026-10-13T10:23:29+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_cc56daa5b02a4b05b382be94cec429a1 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_4f86b413e4ff5bc18d32b603a19b0691 ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "cc56daa5-b02a-4b05-b382-be94cec429a1"^^xsd:string ;
+    :timestamp "2026-10-22T14:22:24+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_cfcd33e2efe6437da7caa7b99d84f843 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_187d6315ca7352b3a31930068ecbfc84 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "cfcd33e2-efe6-437d-a7ca-a7b99d84f843"^^xsd:string ;
+    :timestamp "2026-10-18T14:18:24+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d0d256376d7042a0a25b5c87c4878192 a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=6> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_56bbe3af60035570b71bf398d6b02d40 ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d0d25637-6d70-42a0-a25b-5c87c4878192"^^xsd:string ;
+    :timestamp "2026-10-16T16:41:03+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d324d67599944871a728cc318621093e a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=3> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d01494aa54015f87a119722767818cfb ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d324d675-9994-4871-a728-cc318621093e"^^xsd:string ;
+    :timestamp "2026-10-08T16:20:52+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d3dacb901b1047e28ea72786f67d7a49 a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d3dacb90-1b10-47e2-8ea7-2786f67d7a49"^^xsd:string ;
+    :timestamp "2026-10-21T08:33:22+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d420a597f9e94263a97289a91dc1983b a :ContentInteractionEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/page/view.php?id=9> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_42f6e4d2f8195c14a42f2db0235497bc ;
+    :isSimulated false ;
+    :sourceName "page"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d420a597-f9e9-4263-a972-89a91dc1983b"^^xsd:string ;
+    :timestamp "2026-10-19T08:31:27+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d841c4d9679245eaa9a2230c6fbae58b a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b19076b056e354f4a0157d73f9076dae ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "d841c4d9-6792-45ea-a9a2-230c6fbae58b"^^xsd:string ;
+    :timestamp "2026-10-21T08:36:30+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d8b346fad0004c79bb1aa0b41968d563 a :InterfaceEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/my/courses.php> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_7a541960fffb5ea6ab2e63318b8d236f ;
+    :isSimulated false ;
+    :sourceName "sans_type"^^xsd:string ;
+    :sourceVerb "toured"^^xsd:string ;
+    :statementId "d8b346fa-d000-4c79-bb1a-a0b41968d563"^^xsd:string ;
+    :timestamp "2026-10-08T15:37:51+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_d9cf5232a40c4a1fb3d9c25dd6b37619 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=11&id=11> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "d9cf5232-a40c-4a1f-b3d9-c25dd6b37619"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_d9f4e3a3c90241cba36e2dcb17424ba7 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=8&id=7> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "d9f4e3a3-c902-41cb-a36e-2dcb17424ba7"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_dae04851d1eb4feea7be517644d20ce1 a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/resource/view.php?id=7> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_764f7130c1d45bcb871a1bafde6c263d ;
+    :isSimulated false ;
+    :sourceName "resource"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "dae04851-d1eb-4fee-a7be-517644d20ce1"^^xsd:string ;
+    :timestamp "2026-10-17T09:41:35+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_db9f7abe37a14bb3ac4f28789b6ecef6 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=14> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_0322d45561d956bdba2ac88cea2213d3 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "db9f7abe-37a1-4bb3-ac4f-28789b6ecef6"^^xsd:string ;
+    :timestamp "2026-10-24T12:35:27+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_e2f355ec708241d5b21fb3ea01de4e1d a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=11&id=13> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "e2f355ec-7082-41d5-b21f-b3ea01de4e1d"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-21T08:33:05+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_e4414ed165c84d5389c0e5021edb996c a :LearningEvent,
+        :SocialInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/forum/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_a96aacdddd045ff5a539acf757edfe17 ;
+    :isSimulated false ;
+    :sourceName "forum"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "e4414ed1-65c8-4d53-89c0-e5021edb996c"^^xsd:string ;
+    :timestamp "2026-10-12T18:47:58+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_e8d4c4a22a6f46eebea458ce4ecba910 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=8&id=9> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "e8d4c4a2-2a6f-46ee-bea4-58ce4ecba910"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-18T14:37:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_e8f3e43670c84c2598c904a89a6f726d a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d01494aa54015f87a119722767818cfb ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "e8f3e436-70c8-4c25-98c9-04a89a6f726d"^^xsd:string ;
+    :timestamp "2026-10-08T16:20:31+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ec197f6a5b6b4510bbb7fa607bdda1dd a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/review.php?attempt=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_2bde9a485736532280120849b02c8d50 ;
+    :isSimulated false ;
+    :sourceName "review"^^xsd:string ;
+    :sourceVerb "receive"^^xsd:string ;
+    :statementId "ec197f6a-5b6b-4510-bbb7-fa607bdda1dd"^^xsd:string ;
+    :timestamp "2026-10-15T15:58:09+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ec625e9533994a11876cc96922535239 a :LearningEvent,
+        :ResourceConsultationEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/review.php?attempt=4> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_199bd29843c15693832dd695c9eaf689 ;
+    :isSimulated false ;
+    :sourceName "review"^^xsd:string ;
+    :sourceVerb "receive"^^xsd:string ;
+    :statementId "ec625e95-3399-4a11-876c-c96922535239"^^xsd:string ;
+    :timestamp "2026-10-21T08:33:06+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_ed72789c942d46e69beb5d344381eacc a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "ed72789c-942d-46e6-9beb-5d344381eacc"^^xsd:string ;
+    :timestamp "2026-10-12T18:42:11+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_eef13314f430458986156aa123c51cf6 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1fb82bcba929534aa30440b8d87e3f85 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "eef13314-f430-4589-8615-6aa123c51cf6"^^xsd:string ;
+    :timestamp "2026-10-08T10:31:32+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_f3353475d37e4f7d90a6672e3bd8c4de a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_56bbe3af60035570b71bf398d6b02d40 ;
+    :isSimulated false ;
+    :sourceName "lms"^^xsd:string ;
+    :sourceVerb "login"^^xsd:string ;
+    :statementId "f3353475-d37e-4f7d-90a6-672e3bd8c4de"^^xsd:string ;
+    :timestamp "2026-10-16T16:39:56+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_f6d13c65311a4761b2fde8f638e4a8d4 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=14&id=19> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "f6d13c65-311a-4761-b2fd-e8f638e4a8d4"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-24T12:37:25+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_f79ec3c263414d9eb3096a71a2c37633 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :UnidentifiedLearner_Account_MoodleReel_admin ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_f54ef48e9dc65a95ae32963a4bcaad1c ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "f79ec3c2-6341-4d9e-b309-6a71a2c37633"^^xsd:string ;
+    :timestamp "2026-10-08T10:36:18+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_admin .
+
+:Event_MoodleReel_f91c7bcb77334eecac59bf7455465911 a :EnrollmentEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_26b1158ab84d5b1f9734577308b5a2e3 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "enrolled"^^xsd:string ;
+    :statementId "f91c7bcb-7733-4eec-ac59-bf7455465911"^^xsd:string ;
+    :timestamp "2026-10-08T15:31:28+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_fb173424bf834b81bcf291de2c21d666 a :LearningEvent,
+        :SelfAssessmentInteractionEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/mod/quiz/view.php?id=5> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1a3dbd5c9f0756838d1ac6f6c3121543 ;
+    :isSimulated false ;
+    :sourceName "assessment"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "fb173424-bf83-4b81-bcf2-91de2c21d666"^^xsd:string ;
+    :timestamp "2026-10-15T15:45:08+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_fcf7e595d61b41b9923edfd8163e21ce a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_b125d3ea020f57c8a33202885b99e536 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "fcf7e595-d61b-41b9-923e-dfd8163e21ce"^^xsd:string ;
+    :timestamp "2026-10-23T08:16:53+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_fe650060944e4ccfbfe37536396b331d a :InterfaceEvent,
+        :LearningEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_d01494aa54015f87a119722767818cfb ;
+    :isSimulated false ;
+    :sourceName "sans_type"^^xsd:string ;
+    :sourceVerb "toured"^^xsd:string ;
+    :statementId "fe650060-944e-4ccf-bfe3-7536396b331d"^^xsd:string ;
+    :timestamp "2026-10-08T16:20:35+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_fe7f3c9fdafa4da0b7abda8dc9a8dc17 a :LearningEvent,
+        :NavigationEvent ;
+    :hasActivity <http://localhost:8080/course/view.php?id=2> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_1a3dbd5c9f0756838d1ac6f6c3121543 ;
+    :isSimulated false ;
+    :sourceName "course"^^xsd:string ;
+    :sourceVerb "viewed"^^xsd:string ;
+    :statementId "fe7f3c9f-dafa-4da0-b7ab-da8dc9a8dc17"^^xsd:string ;
+    :timestamp "2026-10-15T15:45:01+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Event_MoodleReel_feaaf076514d4c27a307008a1ef39c74 a :AssessmentEvent,
+        :LearningEvent ;
+    :courseRef "http://localhost:8080/course/view.php?id=2"^^xsd:string ;
+    :hasActivity <http://localhost:8080/question/question.php?cmid=5&id=4> ;
+    :hasLearner :Student_ETU-2026-001 ;
+    :hasPlatform :Platform_MoodleReel ;
+    :inSession :Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 ;
+    :isSimulated false ;
+    :sourceName "cmi.interaction"^^xsd:string ;
+    :sourceVerb "answered"^^xsd:string ;
+    :statementId "feaaf076-514d-4c27-a307-008a1ef39c74"^^xsd:string ;
+    :success true ;
+    :timestamp "2026-10-12T18:44:07+00:00"^^xsd:dateTime ;
+    :viaAccount :Account_MoodleReel_etudiant01 .
+
+:Rule_53_ChamiloReel_answered_question a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Réponse à une question d'auto-évaluation avec score enregistré"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "question"^^xsd:string ;
+    :ruleSource "Chamilo-Reel"^^xsd:string ;
+    :ruleValue "answered"^^xsd:string ;
+    :targetConcept "AssessmentEvent"^^xsd:string .
+
+:Rule_54_ChamiloReel_complete_assessment a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Fin d'une auto-évaluation avec score total, comme completed dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "assessment"^^xsd:string ;
+    :ruleSource "Chamilo-Reel"^^xsd:string ;
+    :ruleValue "complete"^^xsd:string ;
+    :targetConcept "AssessmentEvent"^^xsd:string .
+
+:Rule_55_ChamiloReel_viewed_resource a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Étape du parcours : leçon, comme page dans Moodle et dans OULAD ; le couple inclut aussi l'ouverture des exercices du parcours"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "resource"^^xsd:string ;
+    :ruleSource "Chamilo-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "ContentInteractionEvent"^^xsd:string .
+
+:Rule_56_MoodleReel_answered_cmi_interaction a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Réponse à une question de test : résultat juste ou faux enregistré, mais sans score par question"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "cmi.interaction"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "answered"^^xsd:string ;
+    :targetConcept "AssessmentEvent"^^xsd:string .
+
+:Rule_57_MoodleReel_completed_attempt a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Tentative de test terminée avec note, comme completed dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "attempt"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "completed"^^xsd:string ;
+    :targetConcept "AssessmentEvent"^^xsd:string .
+
+:Rule_58_MoodleReel_create_discussion a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Nouvelle discussion dans le forum : interaction avec les autres apprenants, comme posted discussion de la source mobile"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "discussion"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "create"^^xsd:string ;
+    :targetConcept "SocialInteractionEvent"^^xsd:string .
+
+:Rule_59_MoodleReel_enrolled_course a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "specifique"^^xsd:string ;
+    :justification "Inscription au cours, comme registered dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "course"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "enrolled"^^xsd:string ;
+    :targetConcept "EnrollmentEvent"^^xsd:string .
+
+:Rule_60_MoodleReel_login_lms a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Connexion : point d'entrée dans l'environnement sans déplacement vers un contenu précis, comme launched de la source mobile"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "lms"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "login"^^xsd:string ;
+    :targetConcept "NavigationEvent"^^xsd:string .
+
+:Rule_61_MoodleReel_receive_review a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Consultation de la correction d'un test déjà terminé : relecture des bonnes réponses comme une référence, sans nouveau résultat"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "review"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "receive"^^xsd:string ;
+    :targetConcept "ResourceConsultationEvent"^^xsd:string .
+
+:Rule_62_MoodleReel_start_attempt a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Début d'une tentative de test sans résultat enregistré, type repris de la règle OULAD quiz"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "attempt"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "start"^^xsd:string ;
+    :targetConcept "SelfAssessmentInteractionEvent"^^xsd:string .
+
+:Rule_63_MoodleReel_toured_sans_type a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Fin de la visite guidée de Moodle : manipulation de l'outil sans contenu d'apprentissage, déclenchée par la plateforme"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "sans_type"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "toured"^^xsd:string ;
+    :targetConcept "InterfaceEvent"^^xsd:string .
+
+:Rule_64_MoodleReel_viewed_assessment a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Page d'accueil d'un test sans tentative : activité d'évaluation sans résultat enregistré, type repris de la règle OULAD quiz"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "assessment"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "SelfAssessmentInteractionEvent"^^xsd:string .
+
+:Rule_65_MoodleReel_viewed_course a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Accueil du cours : point d'entrée et de déplacement comme homepage dans OULAD, mais l'événement couvre aussi l'accueil du site"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "course"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "NavigationEvent"^^xsd:string .
+
+:Rule_66_MoodleReel_viewed_forum a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "partiel"^^xsd:string ;
+    :justification "Ouverture du forum du cours pour lire les échanges, sans y écrire : interaction sociale indirecte, comme forumng dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "forum"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "SocialInteractionEvent"^^xsd:string .
+
+:Rule_67_MoodleReel_viewed_link a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Lien vers une ressource externe, comme url dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "link"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "ResourceConsultationEvent"^^xsd:string .
+
+:Rule_68_MoodleReel_viewed_page a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Page de cours : interaction avec un contenu pédagogique, comme page dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "page"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "ContentInteractionEvent"^^xsd:string .
+
+:Rule_69_MoodleReel_viewed_resource a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "direct"^^xsd:string ;
+    :justification "Fichier PDF de référence, comme resource dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "resource"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "viewed"^^xsd:string ;
+    :targetConcept "ResourceConsultationEvent"^^xsd:string .
+
+:Rule_70_MoodleReel_leave_course a :AlignmentRule,
+        owl:NamedIndividual ;
+    :alignmentType "specifique"^^xsd:string ;
+    :justification "Désinscription du cours, comme unregistered dans OULAD"^^xsd:string ;
+    :ruleField "verb"^^xsd:string ;
+    :ruleName "course"^^xsd:string ;
+    :ruleSource "Moodle-Reel"^^xsd:string ;
+    :ruleValue "leave"^^xsd:string ;
+    :targetConcept "EnrollmentEvent"^^xsd:string .
+
+<http://localhost:8080/course/view.php?id=1> a :Activity ;
+    rdfs:label "Universite-experience" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/forum/discuss.php?d=1> a :Activity ;
+    rdfs:label "clarification chapitre 1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/forum/discuss.php?d=2> a :Activity ;
+    rdfs:label "Histogramme ou diagramme en barres ?" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/forum/discuss.php?d=3> a :Activity ;
+    rdfs:label "Histogramme ou diagramme en barres ?" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/page/view.php?id=12> a :Activity ;
+    rdfs:label "Régression et classification" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/page/view.php?id=9> a :Activity ;
+    rdfs:label "Choisir un graphique" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/resource/view.php?id=13> a :Activity ;
+    rdfs:label "fiche régression" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/my/> a :Activity ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=11&id=11> a :Activity ;
+    rdfs:label "T3Q1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=11&id=12> a :Activity ;
+    rdfs:label "T3Q2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=11&id=13> a :Activity ;
+    rdfs:label "T3Q3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=11&id=14> a :Activity ;
+    rdfs:label "T3Q4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=11&id=15> a :Activity ;
+    rdfs:label "T3Q5" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=14&id=16> a :Activity ;
+    rdfs:label "T4Q1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=14&id=17> a :Activity ;
+    rdfs:label "T4Q2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=14&id=18> a :Activity ;
+    rdfs:label "T4Q3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=14&id=19> a :Activity ;
+    rdfs:label "T4Q4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=14&id=20> a :Activity ;
+    rdfs:label "T4Q5" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=8&id=10> a :Activity ;
+    rdfs:label "T2Q5" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=8&id=6> a :Activity ;
+    rdfs:label "T2Q1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=8&id=7> a :Activity ;
+    rdfs:label "T2Q2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=8&id=8> a :Activity ;
+    rdfs:label "T2Q3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=8&id=9> a :Activity ;
+    rdfs:label "T2Q4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/review.php?attempt=1> a :Activity ;
+    rdfs:label "Review" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/review.php?attempt=2> a :Activity ;
+    rdfs:label "Review" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/review.php?attempt=3> a :Activity ;
+    rdfs:label "Review" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/review.php?attempt=4> a :Activity ;
+    rdfs:label "Review" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/review.php?attempt=5> a :Activity ;
+    rdfs:label "Review" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8082/main/exercise/overview.php?exerciseId=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Auto-évaluation 3" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 4 - Sélectionner" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 5 - Filtrer" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 6 - Grouper" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 7 - Fusionner" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 8 - Tracer un graphique" ;
+    :isPartOf :Platform_ChamiloReel .
+
+:Session_MoodleReel_0b94c1a665705f15b40f42427d337cca a :LearningSession ;
+    :sessionId "0b94c1a6-6570-5f15-b40f-42427d337cca"^^xsd:string .
+
+:Session_MoodleReel_1131cd5009755575ba31ec48b6625669 a :LearningSession ;
+    :sessionId "1131cd50-0975-5575-ba31-ec48b6625669"^^xsd:string .
+
+:Session_MoodleReel_1fb82bcba929534aa30440b8d87e3f85 a :LearningSession ;
+    :sessionId "1fb82bcb-a929-534a-a304-40b8d87e3f85"^^xsd:string .
+
+:Session_MoodleReel_23e945f3663152e3b9187e517eb181ea a :LearningSession ;
+    :sessionId "23e945f3-6631-52e3-b918-7e517eb181ea"^^xsd:string .
+
+:Session_MoodleReel_26b1158ab84d5b1f9734577308b5a2e3 a :LearningSession ;
+    :sessionId "26b1158a-b84d-5b1f-9734-577308b5a2e3"^^xsd:string .
+
+:Session_MoodleReel_4f465d1ffb995c7cb619b112183cbb50 a :LearningSession ;
+    :sessionId "4f465d1f-fb99-5c7c-b619-b112183cbb50"^^xsd:string .
+
+:Session_MoodleReel_4f86b413e4ff5bc18d32b603a19b0691 a :LearningSession ;
+    :sessionId "4f86b413-e4ff-5bc1-8d32-b603a19b0691"^^xsd:string .
+
+:Session_MoodleReel_56fea94e4af154438b02994ca9d1b47b a :LearningSession ;
+    :sessionId "56fea94e-4af1-5443-8b02-994ca9d1b47b"^^xsd:string .
+
+:Session_MoodleReel_59d79df7497b5f2c9e37936ffc7826b3 a :LearningSession ;
+    :sessionId "59d79df7-497b-5f2c-9e37-936ffc7826b3"^^xsd:string .
+
+:Session_MoodleReel_775cb2ce59cb5e2487223e222bfef837 a :LearningSession ;
+    :sessionId "775cb2ce-59cb-5e24-8722-3e222bfef837"^^xsd:string .
+
+:Session_MoodleReel_81b14b08bc965f269a1352bffee5c4ce a :LearningSession ;
+    :sessionId "81b14b08-bc96-5f26-9a13-52bffee5c4ce"^^xsd:string .
+
+:Session_MoodleReel_8a3836a4299a517e822a13aefbdead90 a :LearningSession ;
+    :sessionId "8a3836a4-299a-517e-822a-13aefbdead90"^^xsd:string .
+
+:Session_MoodleReel_9114a7389f9c5c5da0361e1ade72ab9e a :LearningSession ;
+    :sessionId "9114a738-9f9c-5c5d-a036-1e1ade72ab9e"^^xsd:string .
+
+:Session_MoodleReel_9f7ae3ff78ad551a973a2ea43bafaf6d a :LearningSession ;
+    :sessionId "9f7ae3ff-78ad-551a-973a-2ea43bafaf6d"^^xsd:string .
+
+:Session_MoodleReel_9fade6ca05245006a0181fde9fe15628 a :LearningSession ;
+    :sessionId "9fade6ca-0524-5006-a018-1fde9fe15628"^^xsd:string .
+
+:Session_MoodleReel_a1b18e63e8a35bfc952b815c76ba2581 a :LearningSession ;
+    :sessionId "a1b18e63-e8a3-5bfc-952b-815c76ba2581"^^xsd:string .
+
+:Session_MoodleReel_b87451d10fed56168c076fabdc09961f a :LearningSession ;
+    :sessionId "b87451d1-0fed-5616-8c07-6fabdc09961f"^^xsd:string .
+
+:Session_MoodleReel_f5836e853d465dc9bf3bd9c4c7f9c96d a :LearningSession ;
+    :sessionId "f5836e85-3d46-5dc9-bf3b-d9c4c7f9c96d"^^xsd:string .
+
+<http://localhost:8080/mod/page/view.php?id=6> a :Activity ;
+    rdfs:label "Nettoyer un jeu de données" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/attempt.php?attempt=1&cmid=5> a :Activity ;
+    rdfs:label "Test 1 Attempt 1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/attempt.php?attempt=2&cmid=5> a :Activity ;
+    rdfs:label "Test 1 Attempt 2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/attempt.php?attempt=3&cmid=8> a :Activity ;
+    rdfs:label "Test 2 Attempt 3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/attempt.php?attempt=4&cmid=11> a :Activity ;
+    rdfs:label "Test 3 Attempt 4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/attempt.php?attempt=5&cmid=14> a :Activity ;
+    rdfs:label "Test 4 Attempt 5" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/view.php?id=11> a :Activity ;
+    rdfs:label "Test 3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/quiz/view.php?id=8> a :Activity ;
+    rdfs:label "Test 2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/resource/view.php?id=7> a :Activity ;
+    rdfs:label "Fiche nettoyage" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/mod/url/view.php?id=4> a :Activity ;
+    rdfs:label "Article de référence" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/my/courses.php> a :Activity ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=5&id=1> a :Activity ;
+    rdfs:label "T1Q1" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=5&id=2> a :Activity ;
+    rdfs:label "T1Q2" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=5&id=3> a :Activity ;
+    rdfs:label "T1Q3" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=5&id=4> a :Activity ;
+    rdfs:label "T1Q4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8080/question/question.php?cmid=5&id=5> a :Activity ;
+    rdfs:label "T1Q5" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8082/main/exercise/overview.php?exerciseId=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Auto-évaluation 2" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=10&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Avec how=\"left\", merge garde..." ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=11&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quel graphique montre la distribution des notes ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=12&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle bibliothèque pandas utilise-t-il pour tracer ses graphiques ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle fonction associe deux DataFrame par une colonne commune ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+:Session_MoodleReel_42f6e4d2f8195c14a42f2db0235497bc a :LearningSession ;
+    :sessionId "42f6e4d2-f819-5c14-a42f-2db0235497bc"^^xsd:string .
+
+:Session_MoodleReel_72a35fbecf1a583b8c3b7fffa06e110a a :LearningSession ;
+    :sessionId "72a35fbe-cf1a-583b-8c3b-7fffa06e110a"^^xsd:string .
+
+:Session_MoodleReel_764f7130c1d45bcb871a1bafde6c263d a :LearningSession ;
+    :sessionId "764f7130-c1d4-5bcb-871a-1bafde6c263d"^^xsd:string .
+
+:Session_MoodleReel_b19076b056e354f4a0157d73f9076dae a :LearningSession ;
+    :sessionId "b19076b0-56e3-54f4-a015-7d73f9076dae"^^xsd:string .
+
+<http://localhost:8080/mod/quiz/view.php?id=14> a :Activity ;
+    rdfs:label "Test 4" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8082/main/exercise/overview.php?exerciseId=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Auto-évaluation 1" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 3 - Lire un CSV" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle structure pandas représente une seule colonne de données étiquetées ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Que renvoie df.shape ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+:Session_MoodleReel_0322d45561d956bdba2ac88cea2213d3 a :LearningSession ;
+    :sessionId "0322d455-61d9-56bd-ba2a-c88cea2213d3"^^xsd:string .
+
+:Session_MoodleReel_15de07498d5c56f9bc0627da5b0b0fc1 a :LearningSession ;
+    :sessionId "15de0749-8d5c-56f9-bc06-27da5b0b0fc1"^^xsd:string .
+
+:Session_MoodleReel_187d6315ca7352b3a31930068ecbfc84 a :LearningSession ;
+    :sessionId "187d6315-ca73-52b3-a319-30068ecbfc84"^^xsd:string .
+
+:Session_MoodleReel_1a3dbd5c9f0756838d1ac6f6c3121543 a :LearningSession ;
+    :sessionId "1a3dbd5c-9f07-5683-8d1a-c6f6c3121543"^^xsd:string .
+
+:Session_MoodleReel_1c46192337cc578d8809e1035752557a a :LearningSession ;
+    :sessionId "1c461923-37cc-578d-8809-e1035752557a"^^xsd:string .
+
+:Session_MoodleReel_2abea6eadf56577d85220331aeda1fd4 a :LearningSession ;
+    :sessionId "2abea6ea-df56-577d-8522-0331aeda1fd4"^^xsd:string .
+
+:Session_MoodleReel_347ceeaf53f251b8bd003c0c2cd62e70 a :LearningSession ;
+    :sessionId "347ceeaf-53f2-51b8-bd00-3c0c2cd62e70"^^xsd:string .
+
+:Session_MoodleReel_56bbe3af60035570b71bf398d6b02d40 a :LearningSession ;
+    :sessionId "56bbe3af-6003-5570-b71b-f398d6b02d40"^^xsd:string .
+
+:Session_MoodleReel_7a541960fffb5ea6ab2e63318b8d236f a :LearningSession ;
+    :sessionId "7a541960-fffb-5ea6-ab2e-63318b8d236f"^^xsd:string .
+
+:Session_MoodleReel_7c3666cdc4f85d9293146b102ba9a98e a :LearningSession ;
+    :sessionId "7c3666cd-c4f8-5d92-9314-6b102ba9a98e"^^xsd:string .
+
+:Session_MoodleReel_ad6f6094823151a2be3b226058af03ea a :LearningSession ;
+    :sessionId "ad6f6094-8231-51a2-be3b-226058af03ea"^^xsd:string .
+
+:Session_MoodleReel_b125d3ea020f57c8a33202885b99e536 a :LearningSession ;
+    :sessionId "b125d3ea-020f-57c8-a332-02885b99e536"^^xsd:string .
+
+:Session_MoodleReel_c8dedaaff2cb5146b70da5b7ee924f0c a :LearningSession ;
+    :sessionId "c8dedaaf-f2cb-5146-b70d-a5b7ee924f0c"^^xsd:string .
+
+:Session_MoodleReel_d6b8ab119af55400b20a4ef5aaaf3f58 a :LearningSession ;
+    :sessionId "d6b8ab11-9af5-5400-b20a-4ef5aaaf3f58"^^xsd:string .
+
+<http://localhost:8080/mod/page/view.php?id=3> a :Activity ;
+    rdfs:label "Qu'est-ce que la science des données ?" ;
+    :isPartOf :Platform_MoodleReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=3&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle fonction charge un fichier CSV dans un DataFrame ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=4&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quel paramètre de read_csv indique le séparateur des colonnes ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=5&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle instruction sélectionne la colonne note ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=6&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quelle est la différence entre loc et iloc ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=7&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Quel opérateur combine deux conditions de filtre avec « et » ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/xapi/quiz/?question=8&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=learnpath> a :Activity ;
+    rdfs:label "Que calcule df.groupby(\"filiere\")[\"note\"].mean() ?" ;
+    :isPartOf :Platform_ChamiloReel .
+
+:Session_MoodleReel_947be8550983566fa111d0eded36207e a :LearningSession ;
+    :sessionId "947be855-0983-566f-a111-d0eded36207e"^^xsd:string .
+
+:Session_MoodleReel_a96aacdddd045ff5a539acf757edfe17 a :LearningSession ;
+    :sessionId "a96aacdd-dd04-5ff5-a539-acf757edfe17"^^xsd:string .
+
+:Session_MoodleReel_d01494aa54015f87a119722767818cfb a :LearningSession ;
+    :sessionId "d01494aa-5401-5f87-a119-722767818cfb"^^xsd:string .
+
+:Session_MoodleReel_f54ef48e9dc65a95ae32963a4bcaad1c a :LearningSession ;
+    :sessionId "f54ef48e-9dc6-5a95-ae32-963a4bcaad1c"^^xsd:string .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=2&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "ÉTAPE 2 - DataFrame" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8080/mod/quiz/view.php?id=5> a :Activity ;
+    rdfs:label "Test 1" ;
+    :isPartOf :Platform_MoodleReel .
+
+:Session_MoodleReel_d6d25790a840595f9d12ad6a7dd95097 a :LearningSession ;
+    :sessionId "d6d25790-a840-595f-9d12-ad6a7dd95097"^^xsd:string .
+
+:Account_ChamiloReel_mbox_aae1b8e935cb a :PlatformAccount ;
+    :accountOf :UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb .
+
+:Session_MoodleReel_199bd29843c15693832dd695c9eaf689 a :LearningSession ;
+    :sessionId "199bd298-43c1-5693-832d-d695c9eaf689"^^xsd:string .
+
+:Session_MoodleReel_2bde9a485736532280120849b02c8d50 a :LearningSession ;
+    :sessionId "2bde9a48-5736-5322-8012-0849b02c8d50"^^xsd:string .
+
+:Session_MoodleReel_46f071aeaa2c53738f3e7ddff1bc0681 a :LearningSession ;
+    :sessionId "46f071ae-aa2c-5373-8f3e-7ddff1bc0681"^^xsd:string .
+
+<http://localhost:8080/mod/forum/view.php?id=2> a :Activity ;
+    rdfs:label "Questions sur le cours" ;
+    :isPartOf :Platform_MoodleReel .
+
+:UnidentifiedLearner_Account_ChamiloReel_mbox_aae1b8e935cb a :Learner,
+        :UnidentifiedLearner .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=1&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "Etape 1. Series" ;
+    :isPartOf :Platform_ChamiloReel .
+
+<http://localhost:8082/main/lp/lp_controller.php?action=view&lp_id=1&isStudentView=true&lp_item=9&cidReq=PYTHONPOURLANALYSEDEDONNEES&id_session=0&gidReq=0&gradebook=0&origin=> a :Activity ;
+    rdfs:label "auto_evaluation_1" ;
+    :isPartOf :Platform_ChamiloReel .
+
+:Session_MoodleReel_5737d2c50d845ee59401eb5ffae3c326 a :LearningSession ;
+    :sessionId "5737d2c5-0d84-5ee5-9401-eb5ffae3c326"^^xsd:string .
+
+<http://localhost:8080> a :Activity ;
+    rdfs:label "Universite-experience" ;
+    :isPartOf :Platform_MoodleReel .
+
+:Account_MoodleReel_admin a :PlatformAccount ;
+    :accountOf :UnidentifiedLearner_Account_MoodleReel_admin .
+
+:UnidentifiedLearner_Account_MoodleReel_admin a :Learner,
+        :UnidentifiedLearner .
+
+<http://localhost:8080/course/view.php?id=2> a :Activity ;
+    rdfs:label "Introduction à la science des données" ;
+    :isPartOf :Platform_MoodleReel .
+
+:Account_ChamiloReel_mbox_e352454f8028 a :PlatformAccount ;
+    :accountOf :Student_ETU-2026-001 ;
+    :institutionalId "ETU-2026-001"^^xsd:string .
+
+:Platform_ChamiloReel a :Platform ;
+    :isSimulated false ;
+    :platformName "Chamilo-Reel"^^xsd:string .
+
+:Account_MoodleReel_etudiant01 a :PlatformAccount ;
+    :accountOf :Student_ETU-2026-001 ;
+    :institutionalId "ETU-2026-001"^^xsd:string .
+
+:Platform_MoodleReel a :Platform ;
+    :isSimulated false ;
+    :platformName "Moodle-Reel"^^xsd:string .
+
+:Student_ETU-2026-001 a :Student ;
+    :institutionalId "ETU-2026-001"^^xsd:string .
+

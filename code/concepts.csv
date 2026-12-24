@@ -1,0 +1,11 @@
+concept;definition
+NavigationEvent;Déplacement dans l'environnement, ou entre les parties d'un cours ou d'un jeu
+ContentInteractionEvent;Interaction avec un contenu pédagogique ou avec un élément du récit
+ResourceConsultationEvent;Consultation d'une ressource de référence, que l'apprenant peut consulter à tout moment
+AssessmentEvent;Tentative d'évaluation pour laquelle un résultat est enregistré (score, réponse juste ou fausse)
+SelfAssessmentInteractionEvent;Interaction avec une activité d'évaluation pour laquelle aucun résultat n'est enregistré
+SocialInteractionEvent;Interaction avec d'autres apprenants ou avec l'équipe pédagogique
+EnrollmentEvent;Inscription à un cours, ou désinscription
+PassiveExplorationEvent;Exploration de l'environnement sans action de l'apprenant
+InterfaceEvent;Geste de manipulation de l'outil, sans contenu d'apprentissage
+ProgressionEvent;Jalon de progression enregistré par la plateforme

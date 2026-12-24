@@ -1,0 +1,11 @@
+indicateur;valeur;commentaire
+Étudiants de la population (registre);303;
+Comptes mobiles présents dans les déclarations;236;
+Comptes reliés à un étudiant (CONSTRUCT);226;95,8 % des comptes
+Comptes reliés à un apprenant non identifié;10;absents du registre
+Comptes reliés à plusieurs personnes;0;doit être 0
+Étudiants ayant un compte mobile relié;226;74,6 % de la population
+Événements mobiles attribués à un étudiant;16563;96,2 % des événements alignés
+Liens hasLearner déduits par la chaîne;17213;= 17 213 événements alignés
+Étudiants du graphe unifié reconnus;303;
+Étudiants du registre absents du graphe unifié;0;
