@@ -37,7 +37,7 @@ Un même apprenant laisse des traces dans plusieurs environnements : une platefo
 ├── resultats_accord_annotateurs/               accord à l'aveugle avec deux annotateurs (81 décisions)
 ├── docs/images/                                logo du mémoire et image d'aperçu du dépôt
 └── code/
-    ├── 01_ … 29_*.py, 28_echelle_mesurer.sh    scripts numérotés (ordre ci-dessous)
+    ├── 01_ … 30_*.py, 28_echelle_mesurer.sh    scripts numérotés (ordre ci-dessous)
     ├── commun.py, mobile_commun.py, personnalisation.py
     ├── charger_fuseki.py                       chargement de l'ontologie et du graphe dans Fuseki
     ├── construire_fiche.py                     fiche d'annotation à l'aveugle
@@ -97,7 +97,7 @@ Le graphe `unified_profiles_v5.ttl` contient les échantillons utilisés dans le
 | Analyses longues (`--complet`) | 12, 13, 15, 16 | QR3 : profils prédictifs et ablations, transfert entre modules, réplication Jo Wilder |
 | Accord inter-annotateurs | 14 | Kappa de Cohen (IC à 95 %) entre les règles et deux fiches remplies à l'aveugle (la seconde n'est pas publiée, à la demande de l'annotatrice) : encadrant 67/81, kappa 0,81 (0,73 sur les 43 règles) ; annotatrice extérieure, qui s'est appuyée sur un outil d'IA générative puis a examiné, corrigé au besoin et validé chacune de ses réponses, 74/81, kappa 0,90 ; kappa de Fleiss (3 jugements) 0,85 → `resultats_accord_annotateurs/` |
 | Expérience réelle | 23 (voir `code/experience_reelle/GUIDE_INSTALLATION.md`) | Traces xAPI réelles de Moodle et Chamilo |
-| Compléments | 24 à 29, `shacl/` | Délai des notes, profils à deux niveaux, gradient boosting (24) ; profil complet sans ontologie comparé à P3 (29) ; alignement sur OULAD et Jo Wilder complets (25) ; lignes de base (26) ; passage à l'échelle Fuseki/TDB2 (27, 28) ; validation SHACL |
+| Compléments | 24 à 30, `shacl/` | Délai des notes, profils à deux niveaux, gradient boosting (24) ; profil complet sans ontologie comparé à P3 (29) ; profil fait des seules évaluations, sans les clics (30) ; alignement sur OULAD et Jo Wilder complets (25) ; lignes de base (26) ; passage à l'échelle Fuseki/TDB2 (27, 28) ; validation SHACL |
 
 `code/tout_lancer.sh` enchaîne les étapes de la source simulée à Fuseki (et les analyses longues avec `--complet`).
 
@@ -163,7 +163,7 @@ The `unified_profiles_v5.ttl` graph contains the samples used in the thesis. Raw
 | Long analyses (`--complet`) | 12, 13, 15, 16 | RQ3 predictive profiles and ablations, transfer, Jo Wilder replication |
 | Inter-annotator agreement | 14 | Cohen's kappa (95% CI) between the rules and two blind annotations (the second sheet is not published, at the annotator's request): supervisor 67/81, kappa 0.81 (0.73 on the 43 rules); external annotator, who used a generative AI tool during her work, then examined, corrected where needed and validated each of her answers, 74/81, kappa 0.90; Fleiss' kappa (3 judgements) 0.85 → `resultats_accord_annotateurs/` |
 | Real experiment | 23 (see `code/experience_reelle/GUIDE_INSTALLATION.md`) | Real xAPI traces from Moodle and Chamilo |
-| Complements | 24–29, `shacl/` | Grade-release delay, two-level profiles, gradient boosting (24); full profile without ontology vs P3 (29); alignment on full datasets (25); baselines (26); Fuseki/TDB2 scalability (27, 28); SHACL validation |
+| Complements | 24–30, `shacl/` | Grade-release delay, two-level profiles, gradient boosting (24); full profile without ontology vs P3 (29); assessment-only profile, without clicks (30); alignment on full datasets (25); baselines (26); Fuseki/TDB2 scalability (27, 28); SHACL validation |
 
 `code/tout_lancer.sh` runs the steps from the simulated source to Fuseki (plus the long analyses with `--complet`).
 
